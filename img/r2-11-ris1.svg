@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480"><rect width="800" height="480" fill="#ffffff"/>
+<text x="400" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" fill="#2348a8" font-weight="bold">Общий корень: гриб</text>
+<rect x="150" y="100" width="500" height="72" rx="14" fill="#fff6d6"/>
+<text x="200" y="152" text-anchor="start" font-family="Arial, sans-serif" font-size="46" fill="#1b2942"><tspan></tspan><tspan fill="#cf3f55">гриб</tspan><tspan></tspan></text>
+<rect x="150" y="190" width="500" height="72" rx="14" fill="#fff6d6"/>
+<text x="200" y="242" text-anchor="start" font-family="Arial, sans-serif" font-size="46" fill="#1b2942"><tspan></tspan><tspan fill="#cf3f55">гриб</tspan><tspan>ок</tspan></text>
+<rect x="150" y="280" width="500" height="72" rx="14" fill="#fff6d6"/>
+<text x="200" y="332" text-anchor="start" font-family="Arial, sans-serif" font-size="46" fill="#1b2942"><tspan></tspan><tspan fill="#cf3f55">гриб</tspan><tspan>ной</tspan></text>
+<rect x="150" y="370" width="500" height="72" rx="14" fill="#fff6d6"/>
+<text x="200" y="422" text-anchor="start" font-family="Arial, sans-serif" font-size="46" fill="#1b2942"><tspan></tspan><tspan fill="#cf3f55">гриб</tspan><tspan>ник</tspan></text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420"><rect width="800" height="420" fill="#ffffff"/>
+<text x="30" y="50" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#1b2942">Деньги за три книги</text>
+<rect x="30" y="65" width="90" height="50" rx="6" fill="#e8eefb" stroke="#17744a" stroke-width="4"/><text x="75" y="102" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#17744a">100</text>
+<text x="135" y="102" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#1b2942">× 6</text>
+<circle cx="325" cy="90" r="32" fill="#fff6d6" stroke="#2348a8" stroke-width="4"/><text x="325" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#2348a8">10</text>
+<text x="390" y="102" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#1b2942">× 12</text>
+<circle cx="580" cy="90" r="32" fill="#fff6d6" stroke="#cf3f55" stroke-width="4"/><text x="580" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#cf3f55">1</text>
+<text x="645" y="102" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#1b2942">× 21</text>
+<text x="400" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" fill="#2348a8">↓ меняем: 10 мелких монет на 1 крупную</text>
+<text x="30" y="250" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#1b2942">После размена: 741 рубль</text>
+<rect x="30" y="265" width="90" height="50" rx="6" fill="#e8eefb" stroke="#17744a" stroke-width="4"/><text x="75" y="302" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#17744a">100</text>
+<text x="135" y="302" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#cf3f55">× 7</text>
+<circle cx="325" cy="290" r="32" fill="#fff6d6" stroke="#2348a8" stroke-width="4"/><text x="325" y="300" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#2348a8">10</text>
+<text x="390" y="302" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#cf3f55">× 4</text>
+<circle cx="580" cy="290" r="32" fill="#fff6d6" stroke="#cf3f55" stroke-width="4"/><text x="580" y="300" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#cf3f55">1</text>
+<text x="645" y="302" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#cf3f55">× 1</text>
+</svg>
