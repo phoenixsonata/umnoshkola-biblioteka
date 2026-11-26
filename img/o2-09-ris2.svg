@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400"><rect width="800" height="400" fill="#1b2942" rx="20"/>
+<defs><clipPath id="c"><circle cx="560" cy="200" r="110"/></clipPath>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#fff6d6"/><stop offset="0.5" stop-color="#e9c46a"/><stop offset="0.52" stop-color="#2b3a55"/><stop offset="1" stop-color="#2b3a55"/></linearGradient></defs>
+<circle cx="560" cy="200" r="110" fill="url(#g)"/>
+<polygon points="190,180 450,95 450,305 190,220" fill="#ffd54a" opacity="0.35"/>
+<rect x="40" y="165" width="150" height="70" rx="12" fill="#8fb1ee"/><rect x="40" y="165" width="50" height="70" rx="12" fill="#2348a8"/>
+<g font-family="Arial, sans-serif" font-size="30" fill="#ffffff" text-anchor="middle"><text x="115" y="285">фонарик</text><text x="500" y="350">светлая сторона</text><text x="640" y="60">тёмная сторона</text></g>
+</svg>

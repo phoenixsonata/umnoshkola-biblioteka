@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520"><rect width="800" height="520" fill="#ffffff"/>
+<rect x="20" y="20" width="240" height="480" rx="18" fill="#fff6d6" stroke="#17744a" stroke-width="5"/>
+<text x="140" y="85" text-anchor="middle" font-family="Arial, sans-serif" font-size="44" fill="#1b2942" font-weight="bold">0 · 5 = 0</text>
+<rect x="45" y="120" width="80" height="65" rx="8" fill="#e8eefb" stroke="#2348a8" stroke-width="4"/>
+<rect x="145" y="120" width="80" height="65" rx="8" fill="#e8eefb" stroke="#2348a8" stroke-width="4"/>
+<rect x="45" y="205" width="80" height="65" rx="8" fill="#e8eefb" stroke="#2348a8" stroke-width="4"/>
+<rect x="145" y="205" width="80" height="65" rx="8" fill="#e8eefb" stroke="#2348a8" stroke-width="4"/>
+<rect x="45" y="290" width="80" height="65" rx="8" fill="#e8eefb" stroke="#2348a8" stroke-width="4"/>
+<text x="140" y="450" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" fill="#17744a" font-weight="bold">0 конфет</text>
+<rect x="280" y="20" width="240" height="480" rx="18" fill="#fff6d6" stroke="#17744a" stroke-width="5"/>
+<text x="400" y="85" text-anchor="middle" font-family="Arial, sans-serif" font-size="44" fill="#1b2942" font-weight="bold">0 : 5 = 0</text>
+<text x="400" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" fill="#1b2942">0 конфет</text>
+
+
+
+
+
+<rect x="300" y="250" width="62" height="55" rx="8" fill="#e8eefb" stroke="#2348a8" stroke-width="4"/>
+<rect x="372" y="250" width="62" height="55" rx="8" fill="#e8eefb" stroke="#2348a8" stroke-width="4"/>
+<rect x="444" y="250" width="62" height="55" rx="8" fill="#e8eefb" stroke="#2348a8" stroke-width="4"/>
+<rect x="300" y="325" width="62" height="55" rx="8" fill="#e8eefb" stroke="#2348a8" stroke-width="4"/>
+<rect x="372" y="325" width="62" height="55" rx="8" fill="#e8eefb" stroke="#2348a8" stroke-width="4"/>
+<text x="400" y="450" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" fill="#17744a" font-weight="bold">каждой по 0</text>
+<rect x="540" y="20" width="240" height="480" rx="18" fill="#fff6d6" stroke="#cf3f55" stroke-width="5"/>
+<text x="660" y="85" text-anchor="middle" font-family="Arial, sans-serif" font-size="44" fill="#1b2942" font-weight="bold">5 : 0</text>
+<circle cx="595" cy="170" r="11" fill="#cf3f55"/>
+<circle cx="627" cy="170" r="11" fill="#cf3f55"/>
+<circle cx="659" cy="170" r="11" fill="#cf3f55"/>
+<circle cx="691" cy="170" r="11" fill="#cf3f55"/>
+<circle cx="723" cy="170" r="11" fill="#cf3f55"/>
+<polygon points="620,230 700,230 740,270 740,350 700,390 620,390 580,350 580,270" fill="#cf3f55"/>
+<text x="660" y="332" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" fill="#ffffff" font-weight="bold">СТОП</text>
+<text x="660" y="450" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" fill="#cf3f55" font-weight="bold">нельзя</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+<rect width="800" height="560" fill="#ffffff"/>
+<defs><marker id="a" markerUnits="userSpaceOnUse" markerWidth="26" markerHeight="26" refX="22" refY="13" orient="auto"><path d="M0 0 L26 13 L0 26 Z" fill="#cf3f55"/></marker></defs>
+<circle cx="710" cy="60" r="38" fill="#ffd54a"/>
+<path d="M440 480 L800 390 L800 480 Z" fill="#8fbf7a"/>
+<path d="M0 480 Q100 460 200 480 Q300 500 400 480 Q500 460 600 480 Q700 500 800 480 L800 560 L0 560 Z" fill="#5aa9e6"/>
+<path d="M800 445 Q650 470 520 478" stroke="#5aa9e6" stroke-width="14" fill="none"/>
+<path d="M330 135 Q300 135 305 110 Q310 85 340 90 Q350 60 390 70 Q420 50 450 80 Q490 75 490 110 Q495 135 465 135 Z" fill="#e8eefb" stroke="#2348a8" stroke-width="5"/>
+<g stroke="#2348a8" stroke-width="6" stroke-linecap="round"><path d="M360 160 L352 190"/><path d="M400 160 L392 190"/><path d="M440 160 L432 190"/></g>
+<path d="M150 445 L150 130" stroke="#cf3f55" stroke-width="8" fill="none" marker-end="url(#a)"/>
+<path d="M490 150 L570 350" stroke="#cf3f55" stroke-width="8" fill="none" marker-end="url(#a)"/>
+<path d="M700 455 L540 470" stroke="#cf3f55" stroke-width="8" fill="none" marker-end="url(#a)"/>
+<g font-family="Arial, sans-serif" font-size="30" fill="#1b2942">
+<text x="180" y="300" font-weight="bold">1. Пар</text><text x="180" y="335">поднимается</text>
+<text x="300" y="45" font-weight="bold">2. Облако</text>
+<text x="540" y="230" font-weight="bold">3. Дождь, снег</text>
+<text x="600" y="420" font-weight="bold">4. Река</text>
+<text x="40" y="530" font-weight="bold" fill="#ffffff">Море</text>
+</g>
+</svg>
