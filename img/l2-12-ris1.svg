@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560"><rect width="800" height="560" fill="#ffffff"/>
+<text x="400" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#2348a8">Эпитет делает картину ярче</text>
+<rect x="20" y="80" width="760" height="150" rx="14" fill="#ffffff" stroke="#1b2942" stroke-width="3"/>
+<text x="400" y="125" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#1b2942">Без эпитетов</text>
+<text x="400" y="195" text-anchor="middle" font-family="Arial, sans-serif" font-size="46" font-weight="bold" fill="#1b2942">лес и облака</text>
+<text x="400" y="280" text-anchor="middle" font-family="Arial, sans-serif" font-size="48" fill="#2348a8">↓</text>
+<rect x="20" y="300" width="760" height="230" rx="14" fill="#fff6d6" stroke="#cf3f55" stroke-width="3"/>
+<text x="400" y="345" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#cf3f55">С эпитетами</text>
+<rect x="120" y="365" width="300" height="60" rx="12" fill="#ffffff" stroke="#cf3f55" stroke-width="4"/>
+<text x="270" y="410" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#cf3f55">мохнатый</text>
+<text x="500" y="410" text-anchor="start" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#1b2942">лес</text>
+<rect x="120" y="445" width="300" height="60" rx="12" fill="#ffffff" stroke="#cf3f55" stroke-width="4"/>
+<text x="270" y="490" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#cf3f55">седые</text>
+<text x="450" y="490" text-anchor="start" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#1b2942">облака</text>
+</svg>

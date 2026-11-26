@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 510" width="800" height="510"><rect width="800" height="510" fill="#ffffff"/>
+<text x="400" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#2348a8">Правила школы Тома</text>
+<rect x="20" y="80" width="760" height="190" rx="14" fill="#eaf6ef" stroke="#17744a" stroke-width="3"/>
+<text x="400" y="125" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#17744a">We must — мы должны</text>
+<path d="M52 175 L65 189 L90 157" fill="none" stroke="#17744a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="110" y="185" text-anchor="start" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#1b2942">We must wear a school uniform</text>
+<path d="M52 230 L65 244 L90 212" fill="none" stroke="#17744a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="110" y="240" text-anchor="start" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#1b2942">We must listen to the teacher</text>
+<rect x="20" y="295" width="760" height="190" rx="14" fill="#fdecef" stroke="#cf3f55" stroke-width="3"/>
+<text x="400" y="340" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#cf3f55">You mustn't — нельзя</text>
+<path d="M54 374 L86 406 M86 374 L54 406" stroke="#cf3f55" stroke-width="8" stroke-linecap="round"/>
+<text x="110" y="400" text-anchor="start" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#1b2942">You mustn't run in the corridor</text>
+<path d="M54 429 L86 461 M86 429 L54 461" stroke="#cf3f55" stroke-width="8" stroke-linecap="round"/>
+<text x="110" y="455" text-anchor="start" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#1b2942">You mustn't eat in the classroom</text>
+</svg>
