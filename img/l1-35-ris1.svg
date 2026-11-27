@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 650" width="800" height="650"><rect width="800" height="650" fill="#ffffff"/>
+<text x="400" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#2348a8">Кто пришёл к рукавичке</text>
+<rect x="20" y="80" width="760" height="100" rx="14" fill="#e8eefb" stroke="#2348a8" stroke-width="3"/>
+<text x="400" y="142" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#1b2942">Рукавичка лежит в лесу</text>
+<circle cx="80" cy="230" r="26" fill="#cf3f55"/>
+<text x="80" y="242" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#ffffff">1</text>
+<text x="135" y="242" text-anchor="start" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#1b2942">мышка</text>
+<path d="M80 258 L80 267" stroke="#2348a8" stroke-width="4"/>
+<circle cx="80" cy="292" r="26" fill="#cf3f55"/>
+<text x="80" y="304" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#ffffff">2</text>
+<text x="135" y="304" text-anchor="start" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#1b2942">лягушка</text>
+<path d="M80 320 L80 329" stroke="#2348a8" stroke-width="4"/>
+<circle cx="80" cy="354" r="26" fill="#cf3f55"/>
+<text x="80" y="366" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#ffffff">3</text>
+<text x="135" y="366" text-anchor="start" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#1b2942">зайчик</text>
+<path d="M80 382 L80 391" stroke="#2348a8" stroke-width="4"/>
+<circle cx="80" cy="416" r="26" fill="#cf3f55"/>
+<text x="80" y="428" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#ffffff">4</text>
+<text x="135" y="428" text-anchor="start" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#1b2942">лисичка</text>
+<path d="M80 444 L80 453" stroke="#2348a8" stroke-width="4"/>
+<circle cx="80" cy="478" r="26" fill="#cf3f55"/>
+<text x="80" y="490" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#ffffff">5</text>
+<text x="135" y="490" text-anchor="start" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#1b2942">волчок</text>
+<path d="M80 506 L80 515" stroke="#2348a8" stroke-width="4"/>
+<circle cx="80" cy="540" r="26" fill="#cf3f55"/>
+<text x="80" y="552" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#ffffff">6</text>
+<text x="135" y="552" text-anchor="start" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#1b2942">кабан</text>
+<path d="M80 568 L80 577" stroke="#2348a8" stroke-width="4"/>
+<circle cx="80" cy="602" r="26" fill="#cf3f55"/>
+<text x="80" y="614" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#ffffff">7</text>
+<text x="135" y="614" text-anchor="start" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#1b2942">медведь</text>
+</svg>

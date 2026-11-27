@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 555" width="800" height="555"><rect width="800" height="555" fill="#ffffff"/>
+<text x="400" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#2348a8">Согласные звуки: шпаргалка</text>
+<rect x="20" y="80" width="370" height="285" rx="14" fill="#e8eefb" stroke="#2348a8" stroke-width="3"/>
+<text x="205" y="125" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#1b2942">Твёрдые и мягкие</text>
+<text x="205" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#2348a8">Всегда твёрдые</text>
+<text x="205" y="230" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="bold" fill="#2348a8">[ж]  [ш]  [ц]</text>
+<text x="205" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#17744a">Всегда мягкие</text>
+<text x="205" y="340" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="bold" fill="#17744a">[ч']  [щ']  [й']</text>
+<rect x="410" y="80" width="370" height="285" rx="14" fill="#e8eefb" stroke="#2348a8" stroke-width="3"/>
+<text x="595" y="125" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#1b2942">Пары: звонкий — глухой</text>
+<text x="500" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#1b2942">[б]–[п]</text>
+<text x="680" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#1b2942">[в]–[ф]</text>
+<text x="500" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#1b2942">[г]–[к]</text>
+<text x="680" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#1b2942">[д]–[т]</text>
+<text x="500" y="295" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#1b2942">[ж]–[ш]</text>
+<text x="680" y="295" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#1b2942">[з]–[с]</text>
+<rect x="20" y="385" width="760" height="95" rx="14" fill="#fff6d6"/>
+<text x="400" y="427" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#1b2942">Звонкие непарные: [й'] [л] [м] [н] [р]</text>
+<text x="400" y="465" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#1b2942">Глухие непарные: [х] [ц] [ч'] [щ']</text>
+<text x="400" y="525" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#cf3f55">На конце слова звонкий звучит глухо: гриб — [гр'ип]</text>
+</svg>

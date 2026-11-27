@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 555" width="800" height="555"><rect width="800" height="555" fill="#ffffff"/>
+<text x="400" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#2348a8">456 + 278: сколько каких денег</text>
+<text x="246" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#1b2942">456</text>
+<text x="398" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#1b2942">278</text>
+<text x="550" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#1b2942">вместе</text>
+<text x="702" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#1b2942">итог</text>
+<rect x="20" y="125" width="760" height="70" rx="12" fill="#e8eefb"/>
+<text x="95" y="172" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#17744a">100</text>
+<text x="246" y="172" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#1b2942">4</text>
+<text x="398" y="172" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#1b2942">2</text>
+<text x="550" y="172" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#1b2942">6</text>
+<text x="702" y="172" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#cf3f55">7</text>
+<rect x="20" y="210" width="760" height="70" rx="12" fill="#e8eefb"/>
+<text x="95" y="257" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#2348a8">10</text>
+<text x="246" y="257" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#1b2942">5</text>
+<text x="398" y="257" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#1b2942">7</text>
+<text x="550" y="257" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#1b2942">12</text>
+<text x="702" y="257" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#cf3f55">3</text>
+<rect x="20" y="295" width="760" height="70" rx="12" fill="#e8eefb"/>
+<text x="95" y="342" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#cf3f55">1</text>
+<text x="246" y="342" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#1b2942">6</text>
+<text x="398" y="342" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#1b2942">8</text>
+<text x="550" y="342" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#1b2942">14</text>
+<text x="702" y="342" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#cf3f55">4</text>
+<text x="400" y="415" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#cf3f55">14 монет по 1 → 1 монета по 10 и 4 по 1</text>
+<text x="400" y="460" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#cf3f55">13 монет по 10 → 1 купюра по 100 и 3 по 10</text>
+<text x="400" y="505" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#17744a">Итого: 7 купюр, 3 монеты по 10, 4 по 1 — 734 рубля</text>
+</svg>

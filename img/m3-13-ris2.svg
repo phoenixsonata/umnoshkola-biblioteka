@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 555" width="800" height="555"><rect width="800" height="555" fill="#ffffff"/>
+<text x="400" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#2348a8">500 − 263: меняем и убираем</text>
+<text x="246" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#1b2942">500</text>
+<text x="398" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#1b2942">обмен</text>
+<text x="550" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#1b2942">убрали</text>
+<text x="702" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#1b2942">осталось</text>
+<rect x="20" y="125" width="760" height="70" rx="12" fill="#e8eefb"/>
+<text x="95" y="172" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#17744a">100</text>
+<text x="246" y="172" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#1b2942">5</text>
+<text x="398" y="172" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#1b2942">4</text>
+<text x="550" y="172" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#1b2942">2</text>
+<text x="702" y="172" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#cf3f55">2</text>
+<rect x="20" y="210" width="760" height="70" rx="12" fill="#e8eefb"/>
+<text x="95" y="257" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#2348a8">10</text>
+<text x="246" y="257" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#1b2942">0</text>
+<text x="398" y="257" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#1b2942">9</text>
+<text x="550" y="257" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#1b2942">6</text>
+<text x="702" y="257" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#cf3f55">3</text>
+<rect x="20" y="295" width="760" height="70" rx="12" fill="#e8eefb"/>
+<text x="95" y="342" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#cf3f55">1</text>
+<text x="246" y="342" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#1b2942">0</text>
+<text x="398" y="342" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#1b2942">10</text>
+<text x="550" y="342" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#1b2942">3</text>
+<text x="702" y="342" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#cf3f55">7</text>
+<text x="400" y="415" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#cf3f55">1 купюра по 100 → 10 монет по 10</text>
+<text x="400" y="460" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#cf3f55">1 монета по 10 → 10 монет по 1</text>
+<text x="400" y="505" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#17744a">Осталось 237 рублей</text>
+</svg>
