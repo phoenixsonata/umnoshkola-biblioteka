@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400"><rect width="800" height="400" fill="#ffffff"/>
+<rect x="25" y="30" width="170" height="110" rx="12" fill="#e8eefb" stroke="#2348a8" stroke-width="4"/>
+<rect x="41" y="46" width="24" height="34" rx="4" fill="#2348a8"/>
+<rect x="69" y="46" width="24" height="34" rx="4" fill="#2348a8"/>
+<rect x="97" y="46" width="24" height="34" rx="4" fill="#2348a8"/>
+<rect x="125" y="46" width="24" height="34" rx="4" fill="#2348a8"/>
+<rect x="153" y="46" width="24" height="34" rx="4" fill="#2348a8"/>
+<rect x="41" y="88" width="24" height="34" rx="4" fill="#2348a8"/>
+<rect x="69" y="88" width="24" height="34" rx="4" fill="#2348a8"/>
+<rect x="97" y="88" width="24" height="34" rx="4" fill="#2348a8"/>
+<rect x="125" y="88" width="24" height="34" rx="4" fill="#2348a8"/>
+<rect x="153" y="88" width="24" height="34" rx="4" fill="#2348a8"/>
+<rect x="220" y="30" width="170" height="110" rx="12" fill="#e8eefb" stroke="#2348a8" stroke-width="4"/>
+<rect x="236" y="46" width="24" height="34" rx="4" fill="#2348a8"/>
+<rect x="264" y="46" width="24" height="34" rx="4" fill="#2348a8"/>
+<rect x="292" y="46" width="24" height="34" rx="4" fill="#2348a8"/>
+<rect x="320" y="46" width="24" height="34" rx="4" fill="#2348a8"/>
+<rect x="348" y="46" width="24" height="34" rx="4" fill="#2348a8"/>
+<rect x="236" y="88" width="24" height="34" rx="4" fill="#2348a8"/>
+<rect x="264" y="88" width="24" height="34" rx="4" fill="#2348a8"/>
+<rect x="292" y="88" width="24" height="34" rx="4" fill="#2348a8"/>
+<rect x="320" y="88" width="24" height="34" rx="4" fill="#2348a8"/>
+<rect x="348" y="88" width="24" height="34" rx="4" fill="#2348a8"/>
+<rect x="415" y="30" width="170" height="110" rx="12" fill="#e8eefb" stroke="#2348a8" stroke-width="4"/>
+<rect x="431" y="46" width="24" height="34" rx="4" fill="#2348a8"/>
+<rect x="459" y="46" width="24" height="34" rx="4" fill="#2348a8"/>
+<rect x="487" y="46" width="24" height="34" rx="4" fill="#2348a8"/>
+<rect x="515" y="46" width="24" height="34" rx="4" fill="#2348a8"/>
+<rect x="543" y="46" width="24" height="34" rx="4" fill="#2348a8"/>
+<rect x="431" y="88" width="24" height="34" rx="4" fill="#2348a8"/>
+<rect x="459" y="88" width="24" height="34" rx="4" fill="#ffffff" stroke="#2348a8" stroke-width="2" stroke-dasharray="4 3"/>
+<rect x="487" y="88" width="24" height="34" rx="4" fill="#ffffff" stroke="#2348a8" stroke-width="2" stroke-dasharray="4 3"/>
+<rect x="515" y="88" width="24" height="34" rx="4" fill="#ffffff" stroke="#2348a8" stroke-width="2" stroke-dasharray="4 3"/>
+<rect x="543" y="88" width="24" height="34" rx="4" fill="#ffffff" stroke="#2348a8" stroke-width="2" stroke-dasharray="4 3"/>
+<rect x="610" y="30" width="170" height="110" rx="12" fill="#e8eefb" stroke="#2348a8" stroke-width="4"/>
+<rect x="626" y="46" width="24" height="34" rx="4" fill="#ffffff" stroke="#2348a8" stroke-width="2" stroke-dasharray="4 3"/>
+<rect x="654" y="46" width="24" height="34" rx="4" fill="#ffffff" stroke="#2348a8" stroke-width="2" stroke-dasharray="4 3"/>
+<rect x="682" y="46" width="24" height="34" rx="4" fill="#ffffff" stroke="#2348a8" stroke-width="2" stroke-dasharray="4 3"/>
+<rect x="710" y="46" width="24" height="34" rx="4" fill="#ffffff" stroke="#2348a8" stroke-width="2" stroke-dasharray="4 3"/>
+<rect x="738" y="46" width="24" height="34" rx="4" fill="#ffffff" stroke="#2348a8" stroke-width="2" stroke-dasharray="4 3"/>
+<rect x="626" y="88" width="24" height="34" rx="4" fill="#ffffff" stroke="#2348a8" stroke-width="2" stroke-dasharray="4 3"/>
+<rect x="654" y="88" width="24" height="34" rx="4" fill="#ffffff" stroke="#2348a8" stroke-width="2" stroke-dasharray="4 3"/>
+<rect x="682" y="88" width="24" height="34" rx="4" fill="#ffffff" stroke="#2348a8" stroke-width="2" stroke-dasharray="4 3"/>
+<rect x="710" y="88" width="24" height="34" rx="4" fill="#ffffff" stroke="#2348a8" stroke-width="2" stroke-dasharray="4 3"/>
+<rect x="738" y="88" width="24" height="34" rx="4" fill="#ffffff" stroke="#2348a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="110" y="172" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#1b2942">1 стр.</text>
+<text x="305" y="172" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#1b2942">2 стр.</text>
+<text x="500" y="172" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#1b2942">3 стр.</text>
+<text x="695" y="172" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#1b2942">4 стр.</text>
+<text x="30" y="290" font-family="Arial, sans-serif" font-size="30" fill="#1b2942">Ещё 7</text><text x="30" y="328" font-family="Arial, sans-serif" font-size="30" fill="#1b2942">наклеек:</text>
+<rect x="430" y="260" width="30" height="42" rx="5" fill="#cf3f55"/>
+<rect x="468" y="260" width="30" height="42" rx="5" fill="#cf3f55"/>
+<rect x="506" y="260" width="30" height="42" rx="5" fill="#cf3f55"/>
+<rect x="544" y="260" width="30" height="42" rx="5" fill="#cf3f55"/>
+<rect x="640" y="260" width="30" height="42" rx="5" fill="#17744a"/>
+<rect x="678" y="260" width="30" height="42" rx="5" fill="#17744a"/>
+<rect x="716" y="260" width="30" height="42" rx="5" fill="#17744a"/>
+<line x1="500" y1="250" x2="500" y2="196" stroke="#cf3f55" stroke-width="5"/><polygon points="500,186 490,204 510,204" fill="#cf3f55"/>
+<line x1="695" y1="250" x2="695" y2="196" stroke="#17744a" stroke-width="5"/><polygon points="695,186 685,204 705,204" fill="#17744a"/>
+<text x="470" y="345" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#cf3f55">4 — в пустые</text><text x="470" y="380" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#cf3f55">клетки</text><text x="700" y="345" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#17744a">3 — на новую</text><text x="700" y="380" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#17744a">страницу</text></svg>
