@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 80 800 540" width="800" height="540" font-family="Arial, sans-serif">
+<rect y="80" width="800" height="540" fill="#fff"/>
+
+<rect x="340" y="400" width="120" height="150" fill="#e8eefb" stroke="#1b2942" stroke-width="3"/>
+<rect x="250" y="520" width="300" height="80" rx="14" fill="#fff6d6" stroke="#1b2942" stroke-width="3"/><text x="400" y="572" font-size="34" font-weight="bold" fill="#1b2942" text-anchor="middle">play — играть</text>
+<g stroke="#17744a" stroke-width="8" fill="none"><path d="M360 410 Q250 330 130 260"/><path d="M400 400 L400 260"/><path d="M440 410 Q550 330 670 260"/></g>
+<rect x="10" y="100" width="245" height="150" rx="16" fill="#e8eefb" stroke="#2348a8" stroke-width="3"/>
+<text x="132" y="145" font-size="30" font-weight="bold" fill="#cf3f55" text-anchor="middle">суффикс</text>
+<text x="132" y="190" font-size="28" fill="#1b2942" text-anchor="middle">+ er → player</text><text x="132" y="228" font-size="28" fill="#1b2942" text-anchor="middle">(игрок)</text>
+<rect x="278" y="100" width="245" height="150" rx="16" fill="#e8eefb" stroke="#2348a8" stroke-width="3"/>
+<text x="400" y="145" font-size="30" font-weight="bold" fill="#cf3f55" text-anchor="middle">словосложение</text>
+<text x="400" y="190" font-size="23" fill="#1b2942" text-anchor="middle">+ ground → playground</text><text x="400" y="228" font-size="28" fill="#1b2942" text-anchor="middle">(площадка)</text>
+<rect x="545" y="100" width="245" height="150" rx="16" fill="#e8eefb" stroke="#2348a8" stroke-width="3"/>
+<text x="667" y="145" font-size="30" font-weight="bold" fill="#cf3f55" text-anchor="middle">конверсия</text>
+<text x="667" y="190" font-size="28" fill="#1b2942" text-anchor="middle">a play</text><text x="667" y="228" font-size="28" fill="#1b2942" text-anchor="middle">(пьеса)</text>
+</svg>

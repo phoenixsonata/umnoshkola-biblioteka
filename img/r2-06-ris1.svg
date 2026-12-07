@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" font-family="Arial, sans-serif">
+<rect width="800" height="600" fill="#fff"/>
+<text x="260" y="50" font-size="30" font-weight="bold" fill="#2348a8" text-anchor="middle">звонкий</text>
+<text x="540" y="50" font-size="30" font-weight="bold" fill="#cf3f55" text-anchor="middle">глухой</text>
+<rect x="150" y="70" width="500" height="68" rx="12" fill="#e8eefb" stroke="none" stroke-width="5"/>
+<circle cx="260" cy="104" r="31" fill="#fff" stroke="#1b2942" stroke-width="3"/><text x="260" y="116" font-size="32" fill="#1b2942" text-anchor="middle">[б]</text>
+<circle cx="540" cy="104" r="31" fill="#fff" stroke="#1b2942" stroke-width="3"/><text x="540" y="116" font-size="32" fill="#1b2942" text-anchor="middle">[п]</text>
+<text x="400" y="115" font-size="34" fill="#1b2942" text-anchor="middle">—</text>
+<rect x="150" y="150" width="500" height="68" rx="12" fill="#e8eefb" stroke="none" stroke-width="5"/>
+<circle cx="260" cy="184" r="31" fill="#fff" stroke="#1b2942" stroke-width="3"/><text x="260" y="196" font-size="32" fill="#1b2942" text-anchor="middle">[в]</text>
+<circle cx="540" cy="184" r="31" fill="#fff" stroke="#1b2942" stroke-width="3"/><text x="540" y="196" font-size="32" fill="#1b2942" text-anchor="middle">[ф]</text>
+<text x="400" y="195" font-size="34" fill="#1b2942" text-anchor="middle">—</text>
+<rect x="150" y="230" width="500" height="68" rx="12" fill="#e8eefb" stroke="none" stroke-width="5"/>
+<circle cx="260" cy="264" r="31" fill="#fff" stroke="#1b2942" stroke-width="3"/><text x="260" y="276" font-size="32" fill="#1b2942" text-anchor="middle">[г]</text>
+<circle cx="540" cy="264" r="31" fill="#fff" stroke="#1b2942" stroke-width="3"/><text x="540" y="276" font-size="32" fill="#1b2942" text-anchor="middle">[к]</text>
+<text x="400" y="275" font-size="34" fill="#1b2942" text-anchor="middle">—</text>
+<rect x="150" y="310" width="500" height="68" rx="12" fill="#fff6d6" stroke="#cf3f55" stroke-width="5"/>
+<circle cx="260" cy="344" r="31" fill="#fff" stroke="#1b2942" stroke-width="3"/><text x="260" y="356" font-size="32" fill="#1b2942" text-anchor="middle">[д]</text>
+<circle cx="540" cy="344" r="31" fill="#fff" stroke="#1b2942" stroke-width="3"/><text x="540" y="356" font-size="32" fill="#1b2942" text-anchor="middle">[т]</text>
+<text x="400" y="355" font-size="34" fill="#1b2942" text-anchor="middle">—</text>
+<text x="710" y="355" font-size="30" font-weight="bold" fill="#cf3f55" text-anchor="middle">дуб</text>
+<rect x="150" y="390" width="500" height="68" rx="12" fill="#e8eefb" stroke="none" stroke-width="5"/>
+<circle cx="260" cy="424" r="31" fill="#fff" stroke="#1b2942" stroke-width="3"/><text x="260" y="436" font-size="32" fill="#1b2942" text-anchor="middle">[ж]</text>
+<circle cx="540" cy="424" r="31" fill="#fff" stroke="#1b2942" stroke-width="3"/><text x="540" y="436" font-size="32" fill="#1b2942" text-anchor="middle">[ш]</text>
+<text x="400" y="435" font-size="34" fill="#1b2942" text-anchor="middle">—</text>
+<rect x="150" y="470" width="500" height="68" rx="12" fill="#e8eefb" stroke="none" stroke-width="5"/>
+<circle cx="260" cy="504" r="31" fill="#fff" stroke="#1b2942" stroke-width="3"/><text x="260" y="516" font-size="32" fill="#1b2942" text-anchor="middle">[з]</text>
+<circle cx="540" cy="504" r="31" fill="#fff" stroke="#1b2942" stroke-width="3"/><text x="540" y="516" font-size="32" fill="#1b2942" text-anchor="middle">[с]</text>
+<text x="400" y="515" font-size="34" fill="#1b2942" text-anchor="middle">—</text>
+</svg>

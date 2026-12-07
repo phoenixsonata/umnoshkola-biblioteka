@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" font-family="Arial, sans-serif">
+<rect width="800" height="440" fill="#fff"/>
+<g font-size="34" font-weight="bold" fill="#2348a8" text-anchor="middle"><text x="130" y="60">слово</text><text x="540" y="60">предложение</text></g>
+<line x1="270" y1="30" x2="270" y2="280" stroke="#e8eefb" stroke-width="6"/>
+<!-- word -->
+<rect x="50" y="170" width="160" height="14" rx="4" fill="#1b2942"/>
+<text x="130" y="150" font-size="34" fill="#1b2942" text-anchor="middle">гриб</text>
+<!-- sentence -->
+<rect x="310" y="170" width="120" height="14" rx="4" fill="#1b2942"/>
+<rect x="450" y="170" width="120" height="14" rx="4" fill="#1b2942"/>
+<rect x="590" y="170" width="120" height="14" rx="4" fill="#1b2942"/>
+<circle cx="722" cy="178" r="6" fill="#1b2942"/>
+<g font-size="34" fill="#1b2942" text-anchor="middle"><text x="370" y="150">Ёжик</text><text x="510" y="150">нашёл</text><text x="650" y="150">гриб</text></g>
+<g font-size="28" fill="#1b2942" text-anchor="middle"><text x="130" y="240">1 слово</text><text x="510" y="240">3 слова</text></g>
+<rect x="60" y="300" width="680" height="90" rx="16" fill="#fff6d6" stroke="#2348a8" stroke-width="3"/>
+<text x="400" y="358" font-size="36" fill="#1b2942" text-anchor="middle">Ёжик нашёл гриб.</text>
+</svg>
