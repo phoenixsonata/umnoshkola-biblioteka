@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" width="800" height="540"><rect width="800" height="540" fill="#fff"/>
+<g font-family="Arial, sans-serif" font-weight="bold" fill="#1b2942" text-anchor="middle">
+<rect x="20" y="20" width="760" height="80" rx="14" fill="#fff6d6" stroke="#1b2942" stroke-width="3"/>
+<text x="400" y="55" font-size="30">40 мешков по 50 кг = 2000 кг</text>
+<text x="400" y="88" font-size="30" fill="#cf3f55">= 20 ц = 2 т</text>
+<rect x="20" y="440" width="500" height="16" fill="#b9c0cc"/>
+<rect x="30" y="230" width="290" height="170" fill="#e8eefb" stroke="#1b2942" stroke-width="4"/>
+<g fill="#f1e2c6" stroke="#1b2942" stroke-width="3">
+<rect x="42" y="300" width="60" height="45" rx="10"/><rect x="108" y="300" width="60" height="45" rx="10"/><rect x="174" y="300" width="60" height="45" rx="10"/><rect x="240" y="300" width="60" height="45" rx="10"/>
+<rect x="42" y="350" width="60" height="45" rx="10"/><rect x="108" y="350" width="60" height="45" rx="10"/><rect x="174" y="350" width="60" height="45" rx="10"/><rect x="240" y="350" width="60" height="45" rx="10"/>
+<rect x="75" y="250" width="60" height="45" rx="10"/><rect x="141" y="250" width="60" height="45" rx="10"/><rect x="207" y="250" width="60" height="45" rx="10"/></g>
+<rect x="141" y="250" width="60" height="45" rx="10" fill="none" stroke="#cf3f55" stroke-width="5"/>
+<path d="M171 245L171 190" stroke="#cf3f55" stroke-width="3"/>
+<rect x="116" y="150" width="110" height="42" rx="8" fill="#fff" stroke="#cf3f55" stroke-width="3"/>
+<text x="171" y="181" font-size="30" fill="#cf3f55">50 кг</text>
+<polygon points="320,300 400,300 440,350 440,400 320,400" fill="#2348a8" stroke="#1b2942" stroke-width="4"/>
+<polygon points="340,312 392,312 418,350 340,350" fill="#e8eefb" stroke="#1b2942" stroke-width="3"/>
+<rect x="30" y="400" width="410" height="20" fill="#1b2942"/>
+<circle cx="100" cy="430" r="32" fill="#1b2942"/><circle cx="100" cy="430" r="12" fill="#b9c0cc"/>
+<circle cx="360" cy="430" r="32" fill="#1b2942"/><circle cx="360" cy="430" r="12" fill="#b9c0cc"/>
+<text x="260" y="500" font-size="30">грузовик</text>
+<!-- лесенка -->
+<rect x="560" y="140" width="200" height="70" rx="10" fill="#cf3f55" stroke="#1b2942" stroke-width="3"/>
+<text x="660" y="190" font-size="40" fill="#fff">т</text>
+<rect x="560" y="260" width="200" height="70" rx="10" fill="#2348a8" stroke="#1b2942" stroke-width="3"/>
+<text x="660" y="310" font-size="40" fill="#fff">ц</text>
+<rect x="560" y="380" width="200" height="70" rx="10" fill="#17744a" stroke="#1b2942" stroke-width="3"/>
+<text x="660" y="430" font-size="40" fill="#fff">кг</text>
+<path d="M540 220v30M540 340v30" stroke="#1b2942" stroke-width="4"/>
+<path d="M530 238l10 14 10-14M530 358l10 14 10-14" stroke="#1b2942" stroke-width="4" fill="none"/>
+<text x="470" y="245" font-size="30" text-anchor="end" display="none"></text>
+<text x="660" y="243" font-size="30" fill="#cf3f55">× 10</text>
+<text x="660" y="363" font-size="30" fill="#2348a8">× 100</text>
+</g></svg>
