@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460"><rect width="800" height="460" fill="#fff"/>
+<g font-family="Arial, sans-serif" font-weight="bold" fill="#1b2942" text-anchor="middle">
+<text x="400" y="45" font-size="32">Кругов больше, чем квадратов</text>
+<circle cx="80" cy="130" r="34" fill="#2348a8" stroke="#1b2942" stroke-width="3"/>
+<circle cx="171" cy="130" r="34" fill="#2348a8" stroke="#1b2942" stroke-width="3"/>
+<circle cx="262" cy="130" r="34" fill="#2348a8" stroke="#1b2942" stroke-width="3"/>
+<circle cx="353" cy="130" r="34" fill="#2348a8" stroke="#1b2942" stroke-width="3"/>
+<circle cx="444" cy="130" r="34" fill="#2348a8" stroke="#1b2942" stroke-width="3"/>
+<circle cx="535" cy="130" r="34" fill="#2348a8" stroke="#1b2942" stroke-width="3"/>
+<circle cx="626" cy="130" r="34" fill="#2348a8" stroke="#1b2942" stroke-width="3"/>
+<circle cx="717" cy="130" r="34" fill="#2348a8" stroke="#1b2942" stroke-width="3"/>
+<line x1="80" y1="164" x2="80" y2="216" stroke="#1b2942" stroke-width="4" stroke-dasharray="8 6"/>
+<rect x="48" y="218" width="64" height="64" rx="6" fill="#cf3f55" stroke="#1b2942" stroke-width="3"/>
+<line x1="171" y1="164" x2="171" y2="216" stroke="#1b2942" stroke-width="4" stroke-dasharray="8 6"/>
+<rect x="139" y="218" width="64" height="64" rx="6" fill="#cf3f55" stroke="#1b2942" stroke-width="3"/>
+<line x1="262" y1="164" x2="262" y2="216" stroke="#1b2942" stroke-width="4" stroke-dasharray="8 6"/>
+<rect x="230" y="218" width="64" height="64" rx="6" fill="#cf3f55" stroke="#1b2942" stroke-width="3"/>
+<line x1="353" y1="164" x2="353" y2="216" stroke="#1b2942" stroke-width="4" stroke-dasharray="8 6"/>
+<rect x="321" y="218" width="64" height="64" rx="6" fill="#cf3f55" stroke="#1b2942" stroke-width="3"/>
+<line x1="444" y1="164" x2="444" y2="216" stroke="#1b2942" stroke-width="4" stroke-dasharray="8 6"/>
+<rect x="412" y="218" width="64" height="64" rx="6" fill="#cf3f55" stroke="#1b2942" stroke-width="3"/>
+<rect x="483" y="82" width="286" height="96" rx="14" fill="none" stroke="#17744a" stroke-width="6"/>
+<text x="270" y="330" font-size="30" fill="#cf3f55">5 пар</text>
+<text x="626" y="215" font-size="30" fill="#17744a">без пары — 3</text>
+<text x="626" y="250" font-size="30" fill="#17744a">круга</text>
+<rect x="250" y="355" width="300" height="70" rx="14" fill="#fff6d6" stroke="#1b2942" stroke-width="3"/><text x="400" y="404" font-size="42">8 − 5 = 3</text>
+</g></svg>

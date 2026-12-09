@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560"><rect width="800" height="560" fill="#fff"/>
+<g font-family="Arial, sans-serif" font-weight="bold" fill="#1b2942" text-anchor="middle">
+<text x="400" y="40" font-size="30">Таблица разрядов: число 42 300</text>
+<rect x="100" y="60" width="240" height="40" fill="#e8eefb" stroke="#1b2942" stroke-width="3"/><text x="220" y="90" font-size="26">класс тысяч</text>
+<rect x="340" y="60" width="360" height="40" fill="#fff6d6" stroke="#1b2942" stroke-width="3"/><text x="520" y="90" font-size="26">класс единиц</text>
+<rect x="100" y="100" width="120" height="40" fill="#fff" stroke="#1b2942" stroke-width="3"/><text x="160" y="128" font-size="22">десятки</text>
+<rect x="100" y="140" width="120" height="70" fill="#fff" stroke="#1b2942" stroke-width="3"/><text x="160" y="195" font-size="50" font-family="Courier New, monospace">4</text>
+<rect x="220" y="100" width="120" height="40" fill="#fff" stroke="#1b2942" stroke-width="3"/><text x="280" y="128" font-size="22">единицы</text>
+<rect x="220" y="140" width="120" height="70" fill="#fff" stroke="#1b2942" stroke-width="3"/><text x="280" y="195" font-size="50" font-family="Courier New, monospace">2</text>
+<rect x="340" y="100" width="120" height="40" fill="#fff" stroke="#1b2942" stroke-width="3"/><text x="400" y="128" font-size="22">сотни</text>
+<rect x="340" y="140" width="120" height="70" fill="#fff" stroke="#1b2942" stroke-width="3"/><text x="400" y="195" font-size="50" font-family="Courier New, monospace">3</text>
+<rect x="460" y="100" width="120" height="40" fill="#fff" stroke="#1b2942" stroke-width="3"/><text x="520" y="128" font-size="22">десятки</text>
+<rect x="460" y="140" width="120" height="70" fill="#fff" stroke="#1b2942" stroke-width="3"/><text x="520" y="195" font-size="50" font-family="Courier New, monospace">0</text>
+<rect x="580" y="100" width="120" height="40" fill="#fff" stroke="#1b2942" stroke-width="3"/><text x="640" y="128" font-size="22">единицы</text>
+<rect x="580" y="140" width="120" height="70" fill="#fff" stroke="#1b2942" stroke-width="3"/><text x="640" y="195" font-size="50" font-family="Courier New, monospace">0</text>
+<path d="M200 220 L200 300" stroke="#2348a8" stroke-width="6" fill="none"/><polygon points="184,296 216,296 200,324" fill="#2348a8"/>
+<text x="220" y="262" font-size="26" fill="#2348a8" text-anchor="start">на 2 тысячи (+ 2 000)</text>
+<path d="M520 220 L520 300" stroke="#cf3f55" stroke-width="6" fill="none"/><polygon points="504,296 536,296 520,324" fill="#cf3f55"/>
+<text x="540" y="262" font-size="26" fill="#cf3f55" text-anchor="start">в 10 раз (· 10)</text>
+<rect x="60" y="335" width="280" height="90" rx="14" fill="#e8eefb" stroke="#2348a8" stroke-width="4"/>
+<text x="99" y="400" font-size="56" font-family="Courier New, monospace" text-anchor="start">4</text><text x="133" y="400" font-size="56" font-family="Courier New, monospace" text-anchor="start" fill="#cf3f55">4</text><text x="167" y="400" font-size="56" font-family="Courier New, monospace" text-anchor="start">&#160;300</text>
+<rect x="440" y="335" width="320" height="90" rx="14" fill="#fff6d6" stroke="#cf3f55" stroke-width="4"/>
+<text x="482" y="400" font-size="56" font-family="Courier New, monospace" text-anchor="start">423&#160;00</text><text x="684" y="400" font-size="56" font-family="Courier New, monospace" text-anchor="start" fill="#cf3f55">0</text>
+<text x="215" y="460" font-size="24" fill="#2348a8">цифра в разряде тысяч стала 4</text>
+<text x="600" y="460" font-size="24" fill="#cf3f55">справа приписан один нуль</text>
+</g></svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520"><rect width="800" height="520" fill="#fff"/>
+<g font-family="Arial, sans-serif" font-weight="bold" fill="#1b2942" text-anchor="middle">
+<rect x="30" y="30" width="360" height="460" rx="20" fill="#e8eefb" stroke="#1b2942" stroke-width="3"/>
+<g transform="translate(0,0)"><circle cx="220" cy="170" r="90" fill="#fde0c8" stroke="#1b2942" stroke-width="4"/><circle cx="190" cy="150" r="9" fill="#1b2942"/><circle cx="250" cy="150" r="9" fill="#1b2942"/><path d="M220 160 q-30 50 -8 60 q8 8 16 0 q22 -10 -8 -60z" fill="#f4b58f" stroke="#1b2942" stroke-width="4"/></g>
+<text x="130" y="340" font-size="76" fill="#1b2942">н</text>
+<text x="210" y="340" font-size="76" fill="#cf3f55">о</text>
+<text x="290" y="340" font-size="76" fill="#1b2942">с</text>
+<circle cx="130" cy="385" r="22" fill="#2348a8" stroke="#1b2942" stroke-width="3"/>
+<text x="210" y="458" font-size="32" fill="#2348a8">[н] твёрдый</text>
+<rect x="410" y="30" width="360" height="460" rx="20" fill="#e8eefb" stroke="#1b2942" stroke-width="3"/>
+<g transform="translate(0,-22)"><circle cx="590" cy="110" r="42" fill="#fde0c8" stroke="#1b2942" stroke-width="4"/><circle cx="576" cy="104" r="5" fill="#1b2942"/><circle cx="604" cy="104" r="5" fill="#1b2942"/><path d="M574 124q16 12 32 0" stroke="#1b2942" stroke-width="3" fill="none"/><path d="M552 98q38 -44 76 0z" fill="#2348a8"/><rect x="560" y="152" width="60" height="80" rx="14" fill="#cf3f55" stroke="#1b2942" stroke-width="3"/><path d="M620 175 l40 40" stroke="#1b2942" stroke-width="10" stroke-linecap="round"/><rect x="640" y="205" width="64" height="48" rx="8" fill="#e0a85a" stroke="#1b2942" stroke-width="3"/><path d="M648 205 q24 -34 48 0" stroke="#1b2942" stroke-width="4" fill="none"/><rect x="565" y="232" width="20" height="50" fill="#1b2942"/><rect x="595" y="232" width="20" height="50" fill="#1b2942"/></g>
+<text x="510" y="340" font-size="76" fill="#1b2942">н</text>
+<text x="590" y="340" font-size="76" fill="#cf3f55">ё</text>
+<text x="670" y="340" font-size="76" fill="#1b2942">с</text>
+<circle cx="510" cy="385" r="22" fill="#17744a" stroke="#1b2942" stroke-width="3"/>
+<text x="590" y="458" font-size="32" fill="#17744a">[н’] мягкий</text>
+</g></svg>

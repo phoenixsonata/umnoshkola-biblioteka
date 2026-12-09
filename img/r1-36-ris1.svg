@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440"><rect width="800" height="440" fill="#fff"/>
+<g font-family="Arial, sans-serif" font-weight="bold" fill="#1b2942" text-anchor="middle">
+<rect x="0" y="380" width="800" height="140" fill="#e8eefb"/>
+<circle cx="220" cy="230" r="46" fill="#fde0c8" stroke="#1b2942" stroke-width="3"/><path d="M174 220q46 -62 92 0z" fill="#cf3f55"/><circle cx="206" cy="235" r="5" fill="#1b2942"/><circle cx="234" cy="235" r="5" fill="#1b2942"/><path d="M208 252q12 10 24 0" stroke="#1b2942" stroke-width="3" fill="none"/>
+<rect x="170" y="276" width="100" height="110" rx="20" fill="#2348a8"/><rect x="180" y="386" width="30" height="40" fill="#1b2942"/><rect x="230" y="386" width="30" height="40" fill="#1b2942"/>
+<ellipse cx="310" cy="335" rx="52" ry="38" fill="#fff" stroke="#1b2942" stroke-width="3"/><circle cx="345" cy="305" r="28" fill="#fff" stroke="#1b2942" stroke-width="3"/><polygon points="324,288 328,262 343,282" fill="#fff" stroke="#1b2942" stroke-width="3"/><polygon points="350,282 366,262 370,290" fill="#fff" stroke="#1b2942" stroke-width="3"/><circle cx="336" cy="305" r="4" fill="#1b2942"/><circle cx="355" cy="305" r="4" fill="#1b2942"/><ellipse cx="345" cy="315" rx="4" ry="3" fill="#cf3f55"/>
+<path d="M215 315 q40 30 95 20" stroke="#2348a8" stroke-width="20" stroke-linecap="round" fill="none"/>
+<circle cx="620" cy="355" r="52" fill="#fff" stroke="#2348a8" stroke-width="4"/><path d="M590 345q20 -14 40 -4" stroke="#bcd0ee" stroke-width="5" fill="none"/>
+<text x="82.3" y="60" font-size="38" fill="#cf3f55" text-anchor="start" xml:space="preserve">М</text>
+<text x="113.9" y="60" font-size="38" fill="#1b2942" text-anchor="start" xml:space="preserve">аша </text>
+<text x="198.4" y="60" font-size="38" fill="#cf3f55" text-anchor="start" xml:space="preserve">Б</text>
+<text x="225.8" y="60" font-size="38" fill="#1b2942" text-anchor="start" xml:space="preserve">елова</text>
+<text x="210" y="95" font-size="24" fill="#2348a8">имя и фамилия</text>
+<path d="M210 105 L220 170" stroke="#1b2942" stroke-width="3"/>
+<text x="360.4" y="160" font-size="38" fill="#cf3f55" text-anchor="start" xml:space="preserve">С</text>
+<text x="387.8" y="160" font-size="38" fill="#1b2942" text-anchor="start" xml:space="preserve">нежок</text>
+<text x="430" y="195" font-size="24" fill="#2348a8">кличка кота</text>
+<path d="M400 205 L350 270" stroke="#1b2942" stroke-width="3"/>
+<text x="563.5" y="235" font-size="38" fill="#1b2942" text-anchor="start" xml:space="preserve">снежок</text>
+<text x="630" y="270" font-size="24" fill="#2348a8">комок снега</text>
+</g></svg>

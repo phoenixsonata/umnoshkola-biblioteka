@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600"><rect width="800" height="600" fill="#fff"/>
+<g font-family="Arial, sans-serif" font-weight="bold" fill="#1b2942" text-anchor="middle">
+<rect width="800" height="600" fill="#e8f1fb"/>
+<g transform="translate(800,0) scale(-1,1)"><path d="M20 60 L330 40 L350 200 L330 330 L360 460 L20 480z" fill="#fff6d6" stroke="#1b2942" stroke-width="4"/>
+<path d="M350 200 L450 120 L620 130 L720 190 L700 330 L560 380 L430 360 L330 330z" fill="#d6ecd0" stroke="#17744a" stroke-width="4"/></g>
+<text x="630" y="260" font-size="44">Россия</text>
+<text x="270" y="260" font-size="36" fill="#17744a">Беларусь</text>
+<polygon points="260.0,284.0 264.2,294.2 275.2,295.1 266.8,302.2 269.4,312.9 260.0,307.2 250.6,312.9 253.2,302.2 244.8,295.1 255.8,294.2" fill="#cf3f55" stroke="#1b2942" stroke-width="2"/><text x="335" y="312" font-size="28" fill="#cf3f55">Минск</text>
+<g transform="translate(250,170)"><polygon points="0,-10 -22,22 22,22" fill="#4a9a5c" stroke="#17744a" stroke-width="3"/><polygon points="0,-28 -18,0 18,0" fill="#4a9a5c" stroke="#17744a" stroke-width="3"/><rect x="-4" y="22" width="8" height="10" fill="#8a5a2b"/><ellipse cx="36" cy="18" rx="18" ry="11" fill="#8a5a2b" stroke="#1b2942" stroke-width="2"/><circle cx="52" cy="16" r="7" fill="#8a5a2b" stroke="#1b2942" stroke-width="2"/></g>
+<g transform="translate(150,290)"><rect x="-14" y="-6" width="28" height="44" fill="#c9b79a" stroke="#1b2942" stroke-width="3"/><polygon points="-18,-6 0,-30 18,-6" fill="#cf3f55" stroke="#1b2942" stroke-width="3"/></g>
+<rect x="20" y="490" width="760" height="2" fill="#bcd0ee"/>
+<g transform="translate(50,520) scale(.6)"><polygon points="0,-10 -22,22 22,22" fill="#4a9a5c" stroke="#17744a" stroke-width="3"/><polygon points="0,-28 -18,0 18,0" fill="#4a9a5c" stroke="#17744a" stroke-width="3"/></g>
+<text x="80" y="528" font-size="26" text-anchor="start" fill="#17744a">Беловежская пуща — памятник природы</text>
+<g transform="translate(50,562) scale(.6)"><rect x="-14" y="-6" width="28" height="44" fill="#c9b79a" stroke="#1b2942" stroke-width="3"/><polygon points="-18,-6 0,-30 18,-6" fill="#cf3f55" stroke="#1b2942" stroke-width="3"/></g>
+<text x="80" y="570" font-size="26" text-anchor="start" fill="#1b2942">Мирский замок — памятник культуры</text>
+</g></svg>
