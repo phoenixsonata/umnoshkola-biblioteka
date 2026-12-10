@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460" font-family="Arial, sans-serif"><rect width="800" height="460" fill="#fff"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1b2942"/></marker></defs>
+<rect x="15" y="30" width="340" height="400" rx="12" fill="#fff6d6" stroke="#1b2942" stroke-width="3"/>
+<rect x="445" y="30" width="340" height="400" rx="12" fill="#e8eefb" stroke="#1b2942" stroke-width="3"/>
+<clipPath id="cp"><ellipse cx="185" cy="150" rx="50" ry="70"/></clipPath><ellipse cx="185" cy="150" rx="50" ry="70" fill="#9a6b3f" stroke="#1b2942" stroke-width="3"/>
+<rect x="170" y="70" width="30" height="14" rx="3" fill="#6b4a2a" stroke="#1b2942" stroke-width="3"/>
+<g clip-path="url(#cp)"><path d="M125,95 q12,22 24,0" fill="none" stroke="#1b2942" stroke-width="3"/><path d="M149,95 q12,22 24,0" fill="none" stroke="#1b2942" stroke-width="3"/><path d="M173,95 q12,22 24,0" fill="none" stroke="#1b2942" stroke-width="3"/><path d="M197,95 q12,22 24,0" fill="none" stroke="#1b2942" stroke-width="3"/><path d="M221,95 q12,22 24,0" fill="none" stroke="#1b2942" stroke-width="3"/><path d="M137,119 q12,22 24,0" fill="none" stroke="#1b2942" stroke-width="3"/><path d="M161,119 q12,22 24,0" fill="none" stroke="#1b2942" stroke-width="3"/><path d="M185,119 q12,22 24,0" fill="none" stroke="#1b2942" stroke-width="3"/><path d="M209,119 q12,22 24,0" fill="none" stroke="#1b2942" stroke-width="3"/><path d="M233,119 q12,22 24,0" fill="none" stroke="#1b2942" stroke-width="3"/><path d="M125,143 q12,22 24,0" fill="none" stroke="#1b2942" stroke-width="3"/><path d="M149,143 q12,22 24,0" fill="none" stroke="#1b2942" stroke-width="3"/><path d="M173,143 q12,22 24,0" fill="none" stroke="#1b2942" stroke-width="3"/><path d="M197,143 q12,22 24,0" fill="none" stroke="#1b2942" stroke-width="3"/><path d="M221,143 q12,22 24,0" fill="none" stroke="#1b2942" stroke-width="3"/><path d="M137,167 q12,22 24,0" fill="none" stroke="#1b2942" stroke-width="3"/><path d="M161,167 q12,22 24,0" fill="none" stroke="#1b2942" stroke-width="3"/><path d="M185,167 q12,22 24,0" fill="none" stroke="#1b2942" stroke-width="3"/><path d="M209,167 q12,22 24,0" fill="none" stroke="#1b2942" stroke-width="3"/><path d="M233,167 q12,22 24,0" fill="none" stroke="#1b2942" stroke-width="3"/><path d="M125,191 q12,22 24,0" fill="none" stroke="#1b2942" stroke-width="3"/><path d="M149,191 q12,22 24,0" fill="none" stroke="#1b2942" stroke-width="3"/><path d="M173,191 q12,22 24,0" fill="none" stroke="#1b2942" stroke-width="3"/><path d="M197,191 q12,22 24,0" fill="none" stroke="#1b2942" stroke-width="3"/><path d="M221,191 q12,22 24,0" fill="none" stroke="#1b2942" stroke-width="3"/><path d="M137,215 q12,22 24,0" fill="none" stroke="#1b2942" stroke-width="3"/><path d="M161,215 q12,22 24,0" fill="none" stroke="#1b2942" stroke-width="3"/><path d="M185,215 q12,22 24,0" fill="none" stroke="#1b2942" stroke-width="3"/><path d="M209,215 q12,22 24,0" fill="none" stroke="#1b2942" stroke-width="3"/><path d="M233,215 q12,22 24,0" fill="none" stroke="#1b2942" stroke-width="3"/></g><text x="185" y="310" font-size="100" fill="#2348a8" text-anchor="middle" font-weight="bold">Ш</text>
+<text x="185" y="380" font-size="28" fill="#1b2942" text-anchor="middle">[ш] — глухой, твёрдый</text>
+<ellipse cx="615" cy="150" rx="45" ry="62" fill="#2f8f5f" stroke="#1b2942" stroke-width="3"/>
+<circle cx="615" cy="78" r="24" fill="#2f8f5f" stroke="#1b2942" stroke-width="3"/>
+<line x1="615" y1="98" x2="615" y2="210" stroke="#1b2942" stroke-width="3"/>
+<circle cx="597" cy="140" r="7" fill="#1b2942" stroke="#1b2942" stroke-width="2"/>
+<circle cx="631" cy="150" r="7" fill="#1b2942" stroke="#1b2942" stroke-width="2"/>
+<circle cx="601" cy="180" r="7" fill="#1b2942" stroke="#1b2942" stroke-width="2"/>
+<circle cx="633" cy="190" r="7" fill="#1b2942" stroke="#1b2942" stroke-width="2"/>
+<line x1="572" y1="115" x2="540" y2="135" stroke="#1b2942" stroke-width="4"/>
+<line x1="658" y1="115" x2="690" y2="135" stroke="#1b2942" stroke-width="4"/>
+<line x1="572" y1="150" x2="540" y2="170" stroke="#1b2942" stroke-width="4"/>
+<line x1="658" y1="150" x2="690" y2="170" stroke="#1b2942" stroke-width="4"/>
+<line x1="572" y1="185" x2="540" y2="205" stroke="#1b2942" stroke-width="4"/>
+<line x1="658" y1="185" x2="690" y2="205" stroke="#1b2942" stroke-width="4"/>
+<line x1="605" y1="58" x2="590" y2="36" stroke="#1b2942" stroke-width="3"/>
+<line x1="625" y1="58" x2="640" y2="36" stroke="#1b2942" stroke-width="3"/>
+<text x="615" y="310" font-size="100" fill="#cf3f55" text-anchor="middle" font-weight="bold">Ж</text>
+<text x="615" y="380" font-size="28" fill="#1b2942" text-anchor="middle">[ж] — звонкий, твёрдый</text>
+<line x1="365" y1="205" x2="435" y2="205" stroke="#1b2942" stroke-width="4" marker-end="url(#a)"/>
+<line x1="435" y1="235" x2="365" y2="235" stroke="#1b2942" stroke-width="4" marker-end="url(#a)"/>
+<text x="400" y="280" font-size="28" fill="#1b2942" text-anchor="middle">пара</text>
+</svg>
