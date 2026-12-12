@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" font-family="Arial, sans-serif"><rect width="800" height="520" fill="#fff"/>
+<rect x="20" y="20" width="760" height="320" rx="14" fill="#fff6d6" stroke="#1b2942" stroke-width="3"/>
+<!-- самовар -->
+<g stroke="#1b2942" stroke-width="3" transform="translate(0,30)">
+<rect x="372" y="48" width="56" height="50" fill="#e8eefb"/>
+<path d="M350 100 h100 l8 18 h-116 z" fill="#2348a8"/>
+<path d="M342 118 h116 q50 40 0 110 h-116 q-50 -70 0 -110z" fill="#e0a82e"/>
+<rect x="352" y="228" width="96" height="24" fill="#2348a8"/>
+<rect x="340" y="252" width="120" height="22" rx="6" fill="#1b2942"/>
+<path d="M458 170 h40 q16 0 16 14" fill="none" stroke-width="10"/>
+<path d="M342 170 h-36" fill="none" stroke-width="10"/>
+<circle cx="296" cy="170" r="10" fill="#cf3f55"/>
+</g>
+<path d="M390 68 q-14 -16 0 -30 M412 68 q-14 -16 0 -30" fill="none" stroke="#9aa7c4" stroke-width="5"/>
+<!-- формула -->
+<rect x="20" y="370" width="760" height="130" rx="14" fill="#e8eefb" stroke="#1b2942" stroke-width="3"/>
+<g font-size="42" font-weight="bold" text-anchor="middle" fill="#1b2942">
+<text x="120" y="448" fill="#cf3f55">САМ</text><text x="215" y="448">+</text><text x="350" y="448" fill="#2348a8">ВАР(ИТЬ)</text><text x="490" y="448">=</text><text x="640" y="448" fill="#17744a">САМОВАР</text></g>
+</svg>
