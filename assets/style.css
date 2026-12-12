@@ -206,6 +206,11 @@ a.plashka:hover { transform: translateX(3px); }
 .school { padding: 56px 0; }
 .school .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 32px 48px; align-items: start; }
 .school h2 { font-size: clamp(44px, 6vw, 72px); }
+.school__head { display: flex; flex-direction: column; gap: 28px; align-self: stretch; }
+.school__heroes { display: flex; align-items: flex-end; margin-top: auto; margin-bottom: -56px; }  /* герои стоят на нижнем краю полосы */
+.school__heroes img { height: 150px; width: auto; margin-left: -14px; }
+.school__heroes img:first-child { margin-left: 0; }
+.school__heroes--one img { height: 220px; }
 .school__card { background: var(--sheet); padding: 24px 26px 26px; }
 .school__card p { margin: 0 0 20px; font-size: 17px; }
 .school__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; }
@@ -460,6 +465,11 @@ a.plashka:hover { transform: translateX(3px); }
   .cover { width: 100%; max-width: 520px; margin-top: 0; }
   .grade-hero .shelf { margin-bottom: 0; }
   .school .wrap { grid-template-columns: minmax(0, 1fr); }
+  .school__head { gap: 16px; }
+  .school__head--one { flex-direction: row; align-items: flex-end; justify-content: space-between; }
+  .school__heroes { margin: 0; flex: none; }
+  .school__heroes img { height: 88px; margin-left: -10px; }
+  .school__heroes--one img { height: 120px; }
   .lesson-list { grid-template-columns: minmax(0, 1fr); }
   .chapter, .subject-block { grid-template-columns: minmax(0, 1fr); }
   .site-foot .wrap { grid-template-columns: minmax(0, 1fr); }
