@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" font-family="Arial, sans-serif"><rect width="800" height="480" fill="#fff"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1b2942"/></marker></defs>
+<rect x="15" y="20" width="395" height="440" rx="12" fill="#e8eefb" stroke="#2348a8" stroke-width="3"/>
+<rect x="430" y="20" width="355" height="440" rx="12" fill="#e8eefb" stroke="#2348a8" stroke-width="3"/>
+<rect x="197" y="125" width="16" height="40" rx="2" fill="#8a6a4a" stroke="#1b2942" stroke-width="3"/>
+<polygon points="162,95 212,40 262,95" fill="#2f8f5f" stroke="#1b2942" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="146,130 212,75 278,130" fill="#2f8f5f" stroke="#1b2942" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="132,165 212,110 292,165" fill="#2f8f5f" stroke="#1b2942" stroke-width="3" stroke-linejoin="round"/>
+<rect x="597" y="125" width="16" height="40" rx="2" fill="#8a6a4a" stroke="#1b2942" stroke-width="3"/>
+<polygon points="567,95 607,40 647,95" fill="#2f8f5f" stroke="#1b2942" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="551,130 607,75 663,130" fill="#2f8f5f" stroke="#1b2942" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="537,165 607,110 677,165" fill="#2f8f5f" stroke="#1b2942" stroke-width="3" stroke-linejoin="round"/>
+<text x="65" y="250" font-size="52" fill="#1b2942" text-anchor="middle" font-weight="bold" font-family="'Courier New', monospace">с</text>
+<line x1="65" y1="262" x2="65" y2="298" stroke="#1b2942" stroke-width="3" marker-end="url(#a)"/>
+<text x="65" y="340" font-size="34" fill="#2348a8" text-anchor="middle" font-weight="bold">[с]</text>
+<text x="135" y="250" font-size="52" fill="#1b2942" text-anchor="middle" font-weight="bold" font-family="'Courier New', monospace">о</text>
+<line x1="135" y1="262" x2="135" y2="298" stroke="#1b2942" stroke-width="3" marker-end="url(#a)"/>
+<text x="135" y="340" font-size="34" fill="#cf3f55" text-anchor="middle" font-weight="bold">[а]</text>
+<text x="205" y="250" font-size="52" fill="#1b2942" text-anchor="middle" font-weight="bold" font-family="'Courier New', monospace">с</text>
+<line x1="205" y1="262" x2="205" y2="298" stroke="#1b2942" stroke-width="3" marker-end="url(#a)"/>
+<text x="205" y="340" font-size="34" fill="#2348a8" text-anchor="middle" font-weight="bold">[с]</text>
+<text x="275" y="250" font-size="52" fill="#1b2942" text-anchor="middle" font-weight="bold" font-family="'Courier New', monospace">н</text>
+<line x1="275" y1="262" x2="275" y2="298" stroke="#1b2942" stroke-width="3" marker-end="url(#a)"/>
+<text x="275" y="340" font-size="34" fill="#2348a8" text-anchor="middle" font-weight="bold">[н]</text>
+<text x="345" y="250" font-size="52" fill="#1b2942" text-anchor="middle" font-weight="bold" font-family="'Courier New', monospace">а</text>
+<line x1="345" y1="262" x2="345" y2="298" stroke="#1b2942" stroke-width="3" marker-end="url(#a)"/>
+<text x="345" y="340" font-size="34" fill="#2348a8" text-anchor="middle" font-weight="bold">[а]</text>
+<line x1="335" y1="196" x2="350" y2="178" stroke="#cf3f55" stroke-width="5"/>
+<text x="210" y="410" font-size="28" fill="#1b2942" text-anchor="middle">сосна: 5 букв, 5 звуков</text>
+<text x="520" y="250" font-size="52" fill="#1b2942" text-anchor="middle" font-weight="bold" font-family="'Courier New', monospace">е</text>
+<text x="620" y="250" font-size="52" fill="#1b2942" text-anchor="middle" font-weight="bold" font-family="'Courier New', monospace">л</text>
+<text x="720" y="250" font-size="52" fill="#1b2942" text-anchor="middle" font-weight="bold" font-family="'Courier New', monospace">ь</text>
+<line x1="512" y1="262" x2="485" y2="298" stroke="#1b2942" stroke-width="3" marker-end="url(#a)"/>
+<line x1="528" y1="262" x2="555" y2="298" stroke="#1b2942" stroke-width="3" marker-end="url(#a)"/>
+<text x="480" y="340" font-size="34" fill="#2348a8" text-anchor="middle" font-weight="bold">[й’]</text>
+<text x="560" y="340" font-size="34" fill="#2348a8" text-anchor="middle" font-weight="bold">[э]</text>
+<line x1="620" y1="262" x2="620" y2="298" stroke="#1b2942" stroke-width="3" marker-end="url(#a)"/>
+<text x="620" y="340" font-size="34" fill="#2348a8" text-anchor="middle" font-weight="bold">[л’]</text>
+<circle cx="720" cy="325" r="24" fill="none" stroke="#1b2942" stroke-width="3" stroke-dasharray="6 5"/>
+<text x="700" y="395" font-size="28" fill="#1b2942" text-anchor="middle">нет звука</text>
+<text x="607" y="440" font-size="28" fill="#1b2942" text-anchor="middle">ель: 3 буквы, 3 звука</text>
+</svg>

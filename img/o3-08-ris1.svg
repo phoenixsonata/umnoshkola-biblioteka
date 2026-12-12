@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, sans-serif"><rect width="800" height="500" fill="#fff"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1b2942"/></marker></defs>
+<text x="200" y="45" font-size="34" fill="#17744a" text-anchor="middle" font-weight="bold">Доходы</text>
+<text x="600" y="45" font-size="34" fill="#cf3f55" text-anchor="middle" font-weight="bold">Расходы</text>
+<line x1="200" y1="100" x2="200" y2="150" stroke="#1b2942" stroke-width="3"/>
+<line x1="600" y1="100" x2="600" y2="150" stroke="#1b2942" stroke-width="3"/>
+<line x1="200" y1="100" x2="600" y2="100" stroke="#1b2942" stroke-width="8"/>
+<line x1="400" y1="100" x2="400" y2="380" stroke="#1b2942" stroke-width="10"/>
+<rect x="340" y="380" width="120" height="16" rx="4" fill="#1b2942" stroke="#1b2942" stroke-width="2"/>
+<rect x="30" y="150" width="340" height="200" rx="12" fill="#e8eefb" stroke="#17744a" stroke-width="4"/>
+<rect x="430" y="150" width="340" height="200" rx="12" fill="#e8eefb" stroke="#cf3f55" stroke-width="4"/>
+<rect x="30" y="350" width="340" height="12" rx="4" fill="#1b2942" stroke="#1b2942" stroke-width="2"/>
+<rect x="430" y="350" width="340" height="12" rx="4" fill="#1b2942" stroke="#1b2942" stroke-width="2"/>
+<circle cx="65" cy="196" r="15" fill="#f2c94c" stroke="#1b2942" stroke-width="3"/>
+<text x="88" y="205" font-size="28" fill="#1b2942" text-anchor="start">зарплата мамы</text>
+<circle cx="65" cy="241" r="15" fill="#f2c94c" stroke="#1b2942" stroke-width="3"/>
+<text x="88" y="250" font-size="28" fill="#1b2942" text-anchor="start">зарплата папы</text>
+<circle cx="65" cy="286" r="15" fill="#f2c94c" stroke="#1b2942" stroke-width="3"/>
+<text x="88" y="295" font-size="28" fill="#1b2942" text-anchor="start">пенсия бабушки</text>
+<polygon points="437,250 493,250 485,295 445,295" fill="#c9a77b" stroke="#1b2942" stroke-width="3" stroke-linejoin="round"/>
+<path d="M447,250 q18,-34 36,0" fill="none" stroke="#1b2942" stroke-width="3"/><circle cx="457" cy="244" r="7" fill="#cf3f55" stroke="#1b2942" stroke-width="2"/>
+<circle cx="473" cy="242" r="7" fill="#f2c94c" stroke="#1b2942" stroke-width="2"/>
+<rect x="506" y="262" width="48" height="36" rx="0" fill="#fff6d6" stroke="#1b2942" stroke-width="3"/>
+<polygon points="498,262 530,230 562,262" fill="#cf3f55" stroke="#1b2942" stroke-width="3" stroke-linejoin="round"/>
+<rect x="523" y="278" width="14" height="20" rx="0" fill="#2348a8" stroke="#1b2942" stroke-width="2"/>
+<rect x="563" y="250" width="64" height="40" rx="8" fill="#f2c94c" stroke="#1b2942" stroke-width="3"/>
+<rect x="569" y="257" width="16" height="14" rx="2" fill="#fff" stroke="#1b2942" stroke-width="2"/>
+<rect x="589" y="257" width="16" height="14" rx="2" fill="#fff" stroke="#1b2942" stroke-width="2"/>
+<rect x="609" y="257" width="14" height="14" rx="2" fill="#fff" stroke="#1b2942" stroke-width="2"/>
+<circle cx="577" cy="292" r="8" fill="#1b2942" stroke="#1b2942" stroke-width="2"/>
+<circle cx="613" cy="292" r="8" fill="#1b2942" stroke="#1b2942" stroke-width="2"/>
+<polygon points="646,240 674,240 694,258 686,298 634,298 626,258" fill="#2348a8" stroke="#1b2942" stroke-width="3" stroke-linejoin="round"/>
+<line x1="660" y1="240" x2="660" y2="298" stroke="#fff" stroke-width="3"/>
+<path d="M695,252 h60 v14 a8,8 0 0 0 0,16 v14 h-60 v-14 a8,8 0 0 0 0,-16 z" fill="#fff6d6" stroke="#1b2942" stroke-width="3"/><line x1="733" y1="256" x2="733" y2="294" stroke="#1b2942" stroke-width="2" stroke-dasharray="4 3"/>
+<ellipse cx="300" cy="450" rx="45" ry="32" fill="#f4a8b6" stroke="#1b2942" stroke-width="3"/>
+<polygon points="308,422 322,404 330,426" fill="#f4a8b6" stroke="#1b2942" stroke-width="3" stroke-linejoin="round"/>
+<ellipse cx="346" cy="454" rx="12" ry="10" fill="#f08ca0" stroke="#1b2942" stroke-width="3"/>
+<circle cx="330" cy="442" r="4" fill="#1b2942" stroke="#1b2942" stroke-width="2"/>
+<line x1="288" y1="420" x2="308" y2="420" stroke="#1b2942" stroke-width="5"/>
+<rect x="270" y="476" width="10" height="16" rx="2" fill="#f4a8b6" stroke="#1b2942" stroke-width="3"/>
+<rect x="314" y="476" width="10" height="16" rx="2" fill="#f4a8b6" stroke="#1b2942" stroke-width="3"/>
+<text x="380" y="462" font-size="32" fill="#1b2942" text-anchor="start" font-weight="bold">сбережения</text>
+</svg>

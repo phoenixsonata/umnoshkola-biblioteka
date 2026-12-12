@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" font-family="Arial, sans-serif"><rect width="800" height="520" fill="#fff"/>
+<!-- полки -->
+<rect x="30" y="30" width="350" height="150" rx="12" fill="#fff6d6" stroke="#1b2942" stroke-width="3"/>
+<rect x="420" y="30" width="350" height="150" rx="12" fill="#e8eefb" stroke="#1b2942" stroke-width="3"/>
+<g stroke="#1b2942" stroke-width="2">
+<rect x="55" y="75" width="30" height="70" fill="#cf3f55"/><rect x="90" y="65" width="30" height="80" fill="#2348a8"/><rect x="125" y="80" width="30" height="65" fill="#17744a"/><rect x="160" y="70" width="30" height="75" fill="#cf3f55"/><rect x="195" y="78" width="30" height="67" fill="#2348a8"/><rect x="230" y="68" width="30" height="77" fill="#17744a"/>
+<rect x="445" y="75" width="30" height="70" fill="#17744a"/><rect x="480" y="65" width="30" height="80" fill="#cf3f55"/><rect x="515" y="80" width="30" height="65" fill="#2348a8"/><rect x="550" y="70" width="30" height="75" fill="#17744a"/><rect x="585" y="78" width="30" height="67" fill="#cf3f55"/><rect x="620" y="68" width="30" height="77" fill="#2348a8"/>
+</g>
+<rect x="30" y="145" width="350" height="12" fill="#1b2942"/><rect x="420" y="145" width="350" height="12" fill="#1b2942"/>
+<rect x="105" y="170" width="200" height="0" fill="none"/>
+<text x="205" y="215" font-size="32" font-weight="bold" fill="#1b2942" text-anchor="middle">Сказки — 465</text>
+<text x="595" y="215" font-size="32" font-weight="bold" fill="#1b2942" text-anchor="middle">О природе — 456</text>
+<!-- таблица разрядов -->
+<g stroke="#1b2942" stroke-width="3" fill="none">
+<rect x="130" y="250" width="540" height="240" rx="10"/>
+<line x1="130" y1="310" x2="670" y2="310"/><line x1="130" y1="400" x2="670" y2="400"/>
+<line x1="310" y1="250" x2="310" y2="490"/><line x1="490" y1="250" x2="490" y2="490"/>
+</g>
+<rect x="310" y="310" width="180" height="180" fill="none"/>
+<text x="220" y="292" font-size="30" fill="#2348a8" text-anchor="middle" font-weight="bold">сотни</text>
+<text x="400" y="292" font-size="30" fill="#2348a8" text-anchor="middle" font-weight="bold">десятки</text>
+<text x="580" y="292" font-size="30" fill="#2348a8" text-anchor="middle" font-weight="bold">единицы</text>
+<g font-size="48" font-weight="bold" fill="#1b2942" text-anchor="middle" font-family="monospace">
+<text x="220" y="368">4</text><text x="400" y="368" fill="#cf3f55">6</text><text x="580" y="368">5</text>
+<text x="220" y="458">4</text><text x="400" y="458" fill="#cf3f55">5</text><text x="580" y="458">6</text>
+</g>
+<ellipse cx="400" cy="354" rx="50" ry="34" fill="none" stroke="#cf3f55" stroke-width="5"/>
+<ellipse cx="400" cy="444" rx="50" ry="34" fill="none" stroke="#cf3f55" stroke-width="5"/>
+<text x="80" y="368" font-size="34" fill="#1b2942" text-anchor="middle" font-family="monospace" font-weight="bold">465</text>
+<text x="80" y="458" font-size="34" fill="#1b2942" text-anchor="middle" font-family="monospace" font-weight="bold">456</text>
+<text x="720" y="416" font-size="64" fill="#cf3f55" text-anchor="middle" font-weight="bold">&gt;</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" font-family="Arial, sans-serif"><rect width="800" height="480" fill="#fff"/>
+<rect x="20" y="20" width="360" height="270" rx="14" fill="#fff6d6" stroke="#1b2942" stroke-width="3"/>
+<rect x="420" y="20" width="360" height="270" rx="14" fill="#fff6d6" stroke="#1b2942" stroke-width="3"/>
+<polygon points="110,250 110,90 200,60 200,250" fill="#e8eefb" stroke="#1b2942" stroke-width="4"/><polygon points="200,60 200,250 300,250 300,100" fill="#fff" stroke="#1b2942" stroke-width="4"/>
+<line x1="200" y1="60" x2="200" y2="250" stroke="#cf3f55" stroke-width="8"/>
+<rect x="500" y="80" width="200" height="170" rx="8" fill="#e5e5e5" stroke="#1b2942" stroke-width="4"/><rect x="540" y="140" width="120" height="80" rx="8" fill="#1b2942"/>
+<polygon points="570,220 600,160 630,220" fill="#f2994a"/><polygon points="590,220 605,185 620,220" fill="#f2c94c"/>
+<ellipse cx="575" cy="222" rx="18" ry="10" fill="#444" stroke="#000" stroke-width="2"/><ellipse cx="625" cy="222" rx="18" ry="10" fill="#444" stroke="#000" stroke-width="2"/>
+<rect x="530" y="55" width="40" height="25" fill="#e5e5e5" stroke="#1b2942" stroke-width="4"/>
+<text x="200" y="345" font-size="64" fill="#1b2942" text-anchor="middle" font-weight="bold" >угол</text>
+<text x="520" y="345" font-size="64" fill="#1b2942" font-weight="bold">уго<tspan fill="#2348a8">л</tspan><tspan fill="#cf3f55">ь</tspan></text>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#cf3f55"/></marker></defs>
+<path d="M686,368 C686,410 666,410 656,372" fill="none" stroke="#cf3f55" stroke-width="4" marker-end="url(#a)"/>
+<text x="600" y="450" font-size="30" fill="#cf3f55" text-anchor="middle" font-weight="bold" >ь делает л мягкой</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" font-family="Arial, sans-serif">
+<rect width="800" height="560" fill="#fff"/>
+<defs><marker id="a" markerUnits="userSpaceOnUse" markerWidth="22" markerHeight="22" refX="18" refY="11" orient="auto"><path d="M0 0 L22 11 L0 22 Z" fill="#2348a8"/></marker></defs>
+
+<rect x="20" y="30" width="360" height="200" rx="16" fill="#e8eefb" stroke="#2348a8" stroke-width="3"/><text x="200" y="85" font-size="34" font-weight="bold" fill="#cf3f55" text-anchor="middle">Начало</text>
+<text x="200" y="135" font-size="26" fill="#1b2942" text-anchor="middle">Юхименко: «Хочешь, я тебе</text>
+<text x="200" y="171" font-size="26" fill="#1b2942" text-anchor="middle">обезьянку дам?»</text>
+<rect x="420" y="30" width="360" height="200" rx="16" fill="#e8eefb" stroke="#2348a8" stroke-width="3"/><text x="600" y="85" font-size="34" font-weight="bold" fill="#cf3f55" text-anchor="middle">Зима</text>
+<text x="600" y="135" font-size="26" fill="#1b2942" text-anchor="middle">Проказы дома</text>
+<rect x="420" y="330" width="360" height="200" rx="16" fill="#e8eefb" stroke="#2348a8" stroke-width="3"/><text x="600" y="385" font-size="34" font-weight="bold" fill="#cf3f55" text-anchor="middle">Весна</text>
+<text x="600" y="435" font-size="26" fill="#1b2942" text-anchor="middle">Царь двора</text>
+<rect x="20" y="330" width="360" height="200" rx="16" fill="#e8eefb" stroke="#2348a8" stroke-width="3"/><text x="200" y="385" font-size="34" font-weight="bold" fill="#cf3f55" text-anchor="middle">Осень</text>
+<text x="200" y="435" font-size="26" fill="#1b2942" text-anchor="middle">Развязка: «Хочешь, я тебе</text>
+<text x="200" y="471" font-size="26" fill="#1b2942" text-anchor="middle">обезьянку подарю? Живую»</text>
+<path d="M385 130 L418 130" stroke="#2348a8" stroke-width="6" marker-end="url(#a)"/>
+<path d="M600 233 L600 328" stroke="#2348a8" stroke-width="6" marker-end="url(#a)"/>
+<path d="M415 430 L385 430" stroke="#2348a8" stroke-width="6" marker-end="url(#a)"/>
+<path d="M200 328 L200 233" stroke="#2348a8" stroke-width="6" marker-end="url(#a)"/>
+</svg>

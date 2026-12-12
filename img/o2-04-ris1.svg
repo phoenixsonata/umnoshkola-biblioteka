@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" font-family="Arial, sans-serif">
+<rect width="800" height="520" fill="#fff"/>
+
+<rect x="20" y="20" width="470" height="480" rx="16" fill="#fff6d6" stroke="#2348a8" stroke-width="3"/><text x="255" y="65" font-size="32" font-weight="bold" fill="#1b2942" text-anchor="middle">Паспорт родного края</text>
+<circle cx="62" cy="118" r="22" fill="#cf3f55"/><text x="62" y="128" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">1</text><text x="100" y="128" font-size="28" fill="#1b2942">Название</text>
+<circle cx="62" cy="186" r="22" fill="#cf3f55"/><text x="62" y="196" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">2</text><text x="100" y="196" font-size="28" fill="#1b2942">Регион и символы</text>
+<circle cx="62" cy="254" r="22" fill="#cf3f55"/><text x="62" y="264" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">3</text><text x="100" y="264" font-size="28" fill="#1b2942">Природа</text>
+<circle cx="62" cy="322" r="22" fill="#cf3f55"/><text x="62" y="332" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">4</text><text x="100" y="332" font-size="28" fill="#1b2942">Достопримечательности</text>
+<circle cx="62" cy="390" r="22" fill="#cf3f55"/><text x="62" y="400" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">5</text><text x="100" y="400" font-size="28" fill="#1b2942">История</text>
+<circle cx="62" cy="458" r="22" fill="#cf3f55"/><text x="62" y="468" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">6</text><text x="100" y="468" font-size="28" fill="#1b2942">Чем заняты люди</text>
+<path d="M560 120 Q640 70 730 110 Q780 190 750 290 Q770 380 690 430 Q600 470 540 410 Q510 300 540 220 Q510 160 560 120 Z" fill="#e8eefb" stroke="#2348a8" stroke-width="4"/>
+<path d="M515 250 Q600 300 650 300 Q720 300 780 270" fill="none" stroke="#2348a8" stroke-width="8" opacity=".6"/>
+<circle cx="640" cy="300" r="12" fill="#cf3f55"/><text x="640" y="345" font-size="28" font-weight="bold" fill="#cf3f55" text-anchor="middle">Ярославль</text>
+<text x="640" y="205" font-size="26" fill="#1b2942" text-anchor="middle">Ярославская</text><text x="640" y="236" font-size="26" fill="#1b2942" text-anchor="middle">область</text>
+<text x="700" y="275" font-size="24" fill="#2348a8" text-anchor="middle" transform="rotate(-8 700 275)">река Волга</text></svg>

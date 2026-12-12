@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" font-family="Arial, sans-serif"><rect width="800" height="520" fill="#fff"/>
+<rect x="20" y="20" width="760" height="480" rx="14" fill="#fff6d6" stroke="#1b2942" stroke-width="3"/>
+<!-- окно -->
+<rect x="50" y="50" width="260" height="250" fill="#c9d6ee" stroke="#1b2942" stroke-width="6"/>
+<line x1="180" y1="50" x2="180" y2="300" stroke="#1b2942" stroke-width="6"/><line x1="50" y1="175" x2="310" y2="175" stroke="#1b2942" stroke-width="6"/>
+<path d="M56 270 q50 -30 100 -10 q60 -25 110 0 q30 -10 38 10 v28 h-248z" fill="#fff"/>
+<g fill="#fff" stroke="#8fa3cc" stroke-width="2"><circle cx="90" cy="100" r="6"/><circle cx="140" cy="140" r="6"/><circle cx="220" cy="90" r="6"/><circle cx="260" cy="150" r="6"/><circle cx="110" cy="220" r="6"/><circle cx="230" cy="215" r="6"/></g>
+<!-- календарь -->
+<rect x="500" y="50" width="240" height="130" rx="8" fill="#fff" stroke="#1b2942" stroke-width="4"/>
+<rect x="500" y="50" width="240" height="40" rx="8" fill="#cf3f55" stroke="#1b2942" stroke-width="4"/>
+<text x="620" y="145" font-size="40" font-weight="bold" fill="#1b2942" text-anchor="middle">December</text>
+<!-- стол -->
+<rect x="60" y="400" width="680" height="24" fill="#8a5a2b" stroke="#1b2942" stroke-width="3"/>
+<rect x="100" y="424" width="24" height="70" fill="#8a5a2b"/><rect x="676" y="424" width="24" height="70" fill="#8a5a2b"/>
+<!-- компьютер -->
+<rect x="470" y="250" width="240" height="140" rx="8" fill="#1b2942"/>
+<rect x="482" y="262" width="216" height="116" fill="#fff"/>
+<text x="590" y="332" font-size="40" font-weight="bold" fill="#2348a8" text-anchor="middle">Hi Tom!</text>
+<rect x="450" y="390" width="280" height="12" rx="6" fill="#5b6b8c"/>
+<!-- Маша -->
+<path d="M270 400 v-90 q0 -50 50 -50 h40 q50 0 50 50 v90z" fill="#2348a8" stroke="#1b2942" stroke-width="3"/>
+<rect x="286" y="190" width="108" height="90" rx="30" fill="#8a5a2b" stroke="#1b2942" stroke-width="3"/>
+<circle cx="340" cy="215" r="48" fill="#ffd9b3" stroke="#1b2942" stroke-width="3"/>
+<path d="M290 205 q5 -55 55 -50 q50 0 52 50 q-30 -30 -107 0z" fill="#8a5a2b" stroke="#1b2942" stroke-width="3"/>
+<circle cx="324" cy="222" r="5" fill="#1b2942"/><circle cx="356" cy="222" r="5" fill="#1b2942"/>
+<path d="M326 240 q14 10 28 0" fill="none" stroke="#1b2942" stroke-width="3"/>
+<path d="M395 330 L470 340" stroke="#2348a8" stroke-width="22" stroke-linecap="round"/>
+</svg>

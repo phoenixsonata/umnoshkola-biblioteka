@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" font-family="Arial, sans-serif">
+<rect width="800" height="420" fill="#fff"/>
+<g font-size="32" font-weight="bold" fill="#2348a8" text-anchor="middle">
+<text x="100" y="70">1-й</text><text x="250" y="70">2-й</text><text x="400" y="70">3-й</text><text x="550" y="70">4-й</text><text x="700" y="70">5-й</text></g>
+<!-- toys -->
+<g stroke="#1b2942" stroke-width="3">
+<circle cx="100" cy="150" r="38" fill="#fff6d6"/><circle cx="72" cy="118" r="14" fill="#fff6d6"/><circle cx="128" cy="118" r="14" fill="#fff6d6"/>
+<ellipse cx="250" cy="150" rx="26" ry="38" fill="#e8eefb"/><ellipse cx="236" cy="96" rx="9" ry="26" fill="#e8eefb"/><ellipse cx="264" cy="96" rx="9" ry="26" fill="#e8eefb"/>
+<circle cx="400" cy="108" r="22" fill="#fff6d6"/><path d="M370 135 L430 135 L450 185 L350 185 Z" fill="#e8eefb"/>
+<circle cx="550" cy="150" r="38" fill="#fff"/>
+<rect x="650" y="140" width="100" height="40" rx="8" fill="#e8eefb"/><rect x="670" y="112" width="55" height="30" rx="6" fill="#fff"/><circle cx="672" cy="188" r="12" fill="#1b2942"/><circle cx="730" cy="188" r="12" fill="#1b2942"/>
+</g>
+<path d="M512 150 Q550 120 588 150 M512 150 Q550 180 588 150 M550 112 L550 188" stroke="#cf3f55" stroke-width="4" fill="none"/>
+<circle cx="550" cy="150" r="52" fill="none" stroke="#cf3f55" stroke-width="5"/>
+<g font-size="28" fill="#1b2942" text-anchor="middle"><text x="100" y="228">мишка</text><text x="250" y="228">зайка</text><text x="400" y="228">кукла</text><text x="550" y="228">мяч</text><text x="700" y="228">машинка</text></g>
+<rect x="30" y="238" width="740" height="16" rx="5" fill="#1b2942"/>
+<rect x="150" y="300" width="500" height="80" rx="16" fill="#e8eefb" stroke="#2348a8" stroke-width="3"/>
+<text x="400" y="353" font-size="40" font-weight="bold" fill="#17744a" text-anchor="middle">Сколько? — 5</text>
+</svg>

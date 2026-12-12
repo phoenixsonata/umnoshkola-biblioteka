@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" font-family="Arial, sans-serif"><rect width="800" height="480" fill="#fff"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1b2942"/></marker></defs>
+<polygon points="30,150 130,60 230,150" fill="#cf3f55" stroke="#1b2942" stroke-width="3" stroke-linejoin="round"/>
+<text x="130" y="128" font-size="30" fill="#fff" text-anchor="middle" font-weight="bold">жи ши</text>
+<rect x="40" y="150" width="180" height="140" rx="0" fill="#fff6d6" stroke="#1b2942" stroke-width="3"/>
+<rect x="90" y="175" width="80" height="80" rx="6" fill="#fff" stroke="#2348a8" stroke-width="3"/>
+<text x="130" y="238" font-size="60" fill="#2348a8" text-anchor="middle" font-weight="bold">и</text>
+<ellipse cx="130" cy="370" rx="55" ry="35" fill="#8a6a4a" stroke="#1b2942" stroke-width="3"/>
+<polygon points="75,360 90,325 110,345 130,320 150,345 170,325 185,360" fill="#5a432c" stroke="#1b2942" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="180" cy="375" r="6" fill="#1b2942" stroke="#1b2942" stroke-width="2"/>
+<polygon points="285,150 385,60 485,150" fill="#cf3f55" stroke="#1b2942" stroke-width="3" stroke-linejoin="round"/>
+<text x="385" y="128" font-size="30" fill="#fff" text-anchor="middle" font-weight="bold">ча ща</text>
+<rect x="295" y="150" width="180" height="140" rx="0" fill="#fff6d6" stroke="#1b2942" stroke-width="3"/>
+<rect x="345" y="175" width="80" height="80" rx="6" fill="#fff" stroke="#2348a8" stroke-width="3"/>
+<text x="385" y="238" font-size="60" fill="#2348a8" text-anchor="middle" font-weight="bold">а</text>
+<polygon points="305,400 335,320 365,400" fill="#2f8f5f" stroke="#1b2942" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="355,400 385,320 415,400" fill="#2f8f5f" stroke="#1b2942" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="405,400 435,320 465,400" fill="#2f8f5f" stroke="#1b2942" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="540,150 640,60 740,150" fill="#cf3f55" stroke="#1b2942" stroke-width="3" stroke-linejoin="round"/>
+<text x="640" y="128" font-size="30" fill="#fff" text-anchor="middle" font-weight="bold">чу щу</text>
+<rect x="550" y="150" width="180" height="140" rx="0" fill="#fff6d6" stroke="#1b2942" stroke-width="3"/>
+<rect x="600" y="175" width="80" height="80" rx="6" fill="#fff" stroke="#2348a8" stroke-width="3"/>
+<text x="640" y="238" font-size="60" fill="#2348a8" text-anchor="middle" font-weight="bold">у</text>
+<ellipse cx="640" cy="370" rx="80" ry="22" fill="#8fb5a8" stroke="#1b2942" stroke-width="3"/>
+<polygon points="560,370 535,350 535,390" fill="#8fb5a8" stroke="#1b2942" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="700" cy="364" r="5" fill="#1b2942" stroke="#1b2942" stroke-width="2"/>
+<text x="400" y="450" font-size="30" fill="#1b2942" text-anchor="middle" font-weight="bold">Жи-ши — с и, ча-ща — с а, чу-щу — с у</text>
+</svg>
