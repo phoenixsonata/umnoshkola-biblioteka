@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" font-family="Arial, sans-serif"><rect width="800" height="520" fill="#fff"/>
+<g stroke="#1b2942" stroke-width="3">
+<rect x="40" y="60" width="95" height="150" rx="10" fill="#e8eefb"/>
+<rect x="150" y="60" width="95" height="150" rx="10" fill="#e8eefb"/>
+<rect x="260" y="60" width="95" height="150" rx="10" fill="#e8eefb"/>
+<rect x="370" y="60" width="95" height="150" rx="10" fill="#e8eefb"/>
+</g><g font-size="40" font-weight="bold" fill="#2348a8" text-anchor="middle">
+<text x="87" y="150">10</text>
+<text x="197" y="150">10</text>
+<text x="307" y="150">10</text>
+<text x="417" y="150">10</text>
+</g><g stroke="#1b2942" stroke-width="2" fill="#fff6d6">
+<rect x="520" y="60" width="24" height="150" rx="4"/>
+<rect x="557" y="60" width="24" height="150" rx="4"/>
+<rect x="594" y="60" width="24" height="150" rx="4"/>
+<rect x="631" y="60" width="24" height="150" rx="4"/>
+<rect x="668" y="60" width="24" height="150" rx="4"/>
+<rect x="705" y="60" width="24" height="150" rx="4"/>
+<rect x="742" y="60" width="24" height="150" rx="4"/>
+</g>
+<text x="235" y="270" font-size="32" font-weight="bold" fill="#1b2942" text-anchor="middle">4 десятка — 40</text>
+<text x="640" y="270" font-size="32" font-weight="bold" fill="#1b2942" text-anchor="middle">7 единиц — 7</text>
+<rect x="150" y="360" width="500" height="100" rx="14" fill="#fff6d6" stroke="#1b2942" stroke-width="3"/>
+<text x="400" y="430" font-size="56" font-weight="bold" fill="#cf3f55" text-anchor="middle" font-family="monospace">47 = 40 + 7</text></svg>
