@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13",
+"updated": "2026-12-14",
 "authors": [
 {
 "id": "ekaterina-zhuntova",
@@ -1102,6 +1102,62 @@
 "url": "https://biblioteka.umnoshkola.ru/4-klass/russkij-yazyk/narechie/",
 "title": "Наречие: значение, вопросы, как образуется",
 "published": "2026-12-13",
+"author": "evgeniya-rybalko",
+"where": "4 класс, русский язык",
+"section": "Морфология"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/2-klass/literaturnoe-chtenie/stihi-ob-oseni-tyutchev-balmont-pleshcheev-fet/",
+"title": "Стихи об осени: Тютчев, Бальмонт, Плещеев, Фет",
+"published": "2026-12-14",
+"author": "anna-gromyko",
+"where": "2 класс, литературное чтение",
+"section": "Звуки и краски родной природы в разные времена года"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/literaturnoe-chtenie/pejzazh-bunin-pervyj-sneg-drozhzhin-zimnij-den/",
+"title": "Пейзаж: И. А. Бунин «Первый снег», С. Д. Дрожжин «Зимний день»",
+"published": "2026-12-14",
+"author": "anna-gromyko",
+"where": "3 класс, литературное чтение",
+"section": "Картины природы и произведения о животных"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/matematika/chisla-ot-11-do-20/",
+"title": "Числа от 11 до 20: чтение, запись, сравнение",
+"published": "2026-12-14",
+"author": "ekaterina-zhuntova",
+"where": "1 класс, математика",
+"section": "Числа и величины"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/matematika/millimetr-i-kilometr/",
+"title": "Длина: миллиметр и километр, соотношение в пределах тысячи",
+"published": "2026-12-14",
+"author": "ekaterina-zhuntova",
+"where": "3 класс, математика",
+"section": "Числа и величины"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/okruzhayushhij-mir/chto-takoe-okruzhayushchij-mir/",
+"title": "Что такое окружающий мир и что природа даёт человеку",
+"published": "2026-12-14",
+"author": "evgeniya-rybalko",
+"where": "1 класс, окружающий мир",
+"section": "Природа и человек"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/2-klass/russkij-yazyk/logicheskoe-udarenie/",
+"title": "Логическое ударение в предложении",
+"published": "2026-12-14",
+"author": "evgeniya-rybalko",
+"where": "2 класс, русский язык",
+"section": "Синтаксис"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/4-klass/russkij-yazyk/samostoyatelnye-i-sluzhebnye-chasti-rechi/",
+"title": "Самостоятельные и служебные части речи",
+"published": "2026-12-14",
 "author": "evgeniya-rybalko",
 "where": "4 класс, русский язык",
 "section": "Морфология"
