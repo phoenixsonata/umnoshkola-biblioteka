@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 490" width="800" height="490"><rect width="800" height="490" fill="#ffffff"/><text x="400" y="45" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" fill="#1b2942" font-weight="bold">Trip to St Petersburg</text>
+<rect x="40" y="70" width="720" height="130" rx="14" fill="#e8eefb" stroke="#2348a8" stroke-width="4"/>
+<rect x="90" y="120" width="150" height="50" rx="12" fill="#cf3f55"/><rect x="250" y="115" width="150" height="55" rx="10" fill="#2348a8"/><rect x="410" y="115" width="150" height="55" rx="10" fill="#2348a8"/><rect x="570" y="115" width="150" height="55" rx="10" fill="#2348a8"/>
+<circle cx="150" cy="185" r="14" fill="#1b2942"/><circle cx="330" cy="185" r="14" fill="#1b2942"/><circle cx="490" cy="185" r="14" fill="#1b2942"/><circle cx="650" cy="185" r="14" fill="#1b2942"/>
+<rect x="300" y="72" width="200" height="34" rx="6" fill="#fff6d6" stroke="#cf3f55" stroke-width="3"/>
+<text x="400" y="97" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" fill="#cf3f55" font-weight="bold">St Petersburg</text>
+<text x="400" y="235" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" fill="#cf3f55" font-weight="bold">a train</text>
+<text x="400" y="235" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" fill="#cf3f55" font-weight="bold">a train</text>
+<rect x="40" y="300" width="340" height="75" rx="12" fill="#fff6d6" stroke="#2348a8" stroke-width="4"/>
+<text x="210" y="350" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" fill="#1b2942" font-weight="bold">a ticket</text>
+<rect x="420" y="300" width="340" height="75" rx="12" fill="#fff6d6" stroke="#2348a8" stroke-width="4"/>
+<text x="590" y="350" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" fill="#1b2942" font-weight="bold">a map</text>
+<rect x="40" y="395" width="340" height="75" rx="12" fill="#fff6d6" stroke="#2348a8" stroke-width="4"/>
+<text x="210" y="445" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" fill="#1b2942" font-weight="bold">a suitcase</text>
+<rect x="420" y="395" width="340" height="75" rx="12" fill="#fff6d6" stroke="#2348a8" stroke-width="4"/>
+<text x="590" y="445" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" fill="#1b2942" font-weight="bold">a camera</text></svg>

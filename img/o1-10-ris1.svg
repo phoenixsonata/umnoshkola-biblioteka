@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 490" width="800" height="490"><rect width="800" height="490" fill="#ffffff"/><text x="400" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" fill="#1b2942" font-weight="bold">Что на столе — откуда оно</text>
+<rect x="30" y="65" width="290" height="64" rx="12" fill="#fff6d6" stroke="#2348a8" stroke-width="4"/>
+<text x="175" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" fill="#1b2942" font-weight="bold">хлеб</text>
+<line x1="330" y1="97" x2="440" y2="97" stroke="#cf3f55" stroke-width="6"/><polygon points="452,97 432,85 432,109" fill="#cf3f55"/>
+<rect x="465" y="65" width="305" height="64" rx="12" fill="#e8eefb" stroke="#17744a" stroke-width="4"/>
+<text x="617" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#1b2942" font-weight="bold">колосья в поле</text>
+<rect x="30" y="147" width="290" height="64" rx="12" fill="#fff6d6" stroke="#2348a8" stroke-width="4"/>
+<text x="175" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" fill="#1b2942" font-weight="bold">молоко</text>
+<line x1="330" y1="179" x2="440" y2="179" stroke="#cf3f55" stroke-width="6"/><polygon points="452,179 432,167 432,191" fill="#cf3f55"/>
+<rect x="465" y="147" width="305" height="64" rx="12" fill="#e8eefb" stroke="#17744a" stroke-width="4"/>
+<text x="617" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#1b2942" font-weight="bold">корова на лугу</text>
+<rect x="30" y="229" width="290" height="64" rx="12" fill="#fff6d6" stroke="#2348a8" stroke-width="4"/>
+<text x="175" y="272" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" fill="#1b2942" font-weight="bold">мёд</text>
+<line x1="330" y1="261" x2="440" y2="261" stroke="#cf3f55" stroke-width="6"/><polygon points="452,261 432,249 432,273" fill="#cf3f55"/>
+<rect x="465" y="229" width="305" height="64" rx="12" fill="#e8eefb" stroke="#17744a" stroke-width="4"/>
+<text x="617" y="272" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#1b2942" font-weight="bold">пчела на цветке</text>
+<rect x="30" y="311" width="290" height="64" rx="12" fill="#fff6d6" stroke="#2348a8" stroke-width="4"/>
+<text x="175" y="354" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" fill="#1b2942" font-weight="bold">вода</text>
+<line x1="330" y1="343" x2="440" y2="343" stroke="#cf3f55" stroke-width="6"/><polygon points="452,343 432,331 432,355" fill="#cf3f55"/>
+<rect x="465" y="311" width="305" height="64" rx="12" fill="#e8eefb" stroke="#17744a" stroke-width="4"/>
+<text x="617" y="354" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#1b2942" font-weight="bold">речка</text>
+<rect x="30" y="393" width="290" height="64" rx="12" fill="#fff6d6" stroke="#2348a8" stroke-width="4"/>
+<text x="175" y="436" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" fill="#1b2942" font-weight="bold">стол, салфетка</text>
+<line x1="330" y1="425" x2="440" y2="425" stroke="#cf3f55" stroke-width="6"/><polygon points="452,425 432,413 432,437" fill="#cf3f55"/>
+<rect x="465" y="393" width="305" height="64" rx="12" fill="#e8eefb" stroke="#17744a" stroke-width="4"/>
+<text x="617" y="436" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#1b2942" font-weight="bold">дерево</text></svg>
