@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14",
+"updated": "2026-12-15",
 "authors": [
 {
 "id": "ekaterina-zhuntova",
@@ -1158,6 +1158,62 @@
 "url": "https://biblioteka.umnoshkola.ru/4-klass/russkij-yazyk/samostoyatelnye-i-sluzhebnye-chasti-rechi/",
 "title": "Самостоятельные и служебные части речи",
 "published": "2026-12-14",
+"author": "evgeniya-rybalko",
+"where": "4 класс, русский язык",
+"section": "Морфология"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/literaturnoe-chtenie/bukva-ya-dvojnaya-rol/",
+"title": "Буква Я: звуки [й’а] и [’а], двойная роль буквы",
+"published": "2026-12-15",
+"author": "anna-gromyko",
+"where": "1 класс, литературное чтение",
+"section": "Обучение грамоте"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/2-klass/literaturnoe-chtenie/zimove-zverej-i-skazka-hvost/",
+"title": "Сказки народов России: «Зимовье зверей», чукотская сказка «Хвост»",
+"published": "2026-12-15",
+"author": "anna-gromyko",
+"where": "2 класс, литературное чтение",
+"section": "Фольклор (устное народное творчество)"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/matematika/chislo-i-cifra-0/",
+"title": "Число и цифра 0 при измерении и вычислении",
+"published": "2026-12-15",
+"author": "ekaterina-zhuntova",
+"where": "1 класс, математика",
+"section": "Числа и величины"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/matematika/sekunda-nachalo-okonchanie-prodolzhitelnost/",
+"title": "Время: секунда, начало, окончание и продолжительность события",
+"published": "2026-12-15",
+"author": "ekaterina-zhuntova",
+"where": "3 класс, математика",
+"section": "Числа и величины"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/okruzhayushhij-mir/goroda-zolotogo-kolca/",
+"title": "Города Золотого кольца России",
+"published": "2026-12-15",
+"author": "evgeniya-rybalko",
+"where": "3 класс, окружающий мир",
+"section": "Наша родина — Российская Федерация"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/2-klass/russkij-yazyk/vidy-predlozhenij-po-celi-vyskazyvaniya/",
+"title": "Виды предложений по цели высказывания и интонации",
+"published": "2026-12-15",
+"author": "evgeniya-rybalko",
+"where": "2 класс, русский язык",
+"section": "Синтаксис"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/4-klass/russkij-yazyk/soyuz-kak-chast-rechi/",
+"title": "Союз как часть речи: союзы и, а, но",
+"published": "2026-12-15",
 "author": "evgeniya-rybalko",
 "where": "4 класс, русский язык",
 "section": "Морфология"
