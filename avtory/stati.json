@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12",
+"updated": "2026-12-15",
 "authors": [
 {
 "id": "ekaterina-zhuntova",
@@ -1004,7 +1004,7 @@
 },
 {
 "url": "https://biblioteka.umnoshkola.ru/3-klass/literaturnoe-chtenie/sasha-chernyj-vorobej-slon/",
-"title": "Стихи Саши Чёрного «Воробей», «Что ты тискаешь утёнка...», «Слон»",
+"title": "Саша Чёрный: «Воробей», «Что ты тискаешь утёнка...», «Слон»",
 "published": "2026-12-12",
 "author": "anna-gromyko",
 "where": "3 класс, литературное чтение",
@@ -1046,6 +1046,174 @@
 "url": "https://biblioteka.umnoshkola.ru/4-klass/russkij-yazyk/sklonenie-sushchestvitelnyh/",
 "title": "Склонение имён существительных, несклоняемые слова",
 "published": "2026-12-12",
+"author": "evgeniya-rybalko",
+"where": "4 класс, русский язык",
+"section": "Морфология"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/literaturnoe-chtenie/bukva-g-zvuki-g/",
+"title": "Буква Г: звуки [г] и [г’], сравнение с [к]",
+"published": "2026-12-13",
+"author": "anna-gromyko",
+"where": "1 класс, литературное чтение",
+"section": "Обучение грамоте"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/2-klass/literaturnoe-chtenie/osen-pushkin-tolstoj-prishvin/",
+"title": "Осень у Пушкина, А. К. Толстого и Пришвина: настроение произведения",
+"published": "2026-12-13",
+"author": "anna-gromyko",
+"where": "2 класс, литературное чтение",
+"section": "Звуки и краски родной природы в разные времена года"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/2-klass/matematika/chisla-do-100/",
+"title": "Числа в пределах 100: чтение, запись, десятичный состав",
+"published": "2026-12-13",
+"author": "ekaterina-zhuntova",
+"where": "2 класс, математика",
+"section": "Числа и величины"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/matematika/chisla-do-1000/",
+"title": "Числа в пределах 1000: чтение, запись, сумма разрядных слагаемых",
+"published": "2026-12-13",
+"author": "ekaterina-zhuntova",
+"where": "3 класс, математика",
+"section": "Числа и величины"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/okruzhayushhij-mir/professii-rodnogo-kraya/",
+"title": "Значение труда: профессии жителей родного края",
+"published": "2026-12-13",
+"author": "evgeniya-rybalko",
+"where": "3 класс, окружающий мир",
+"section": "Наша родина — Российская Федерация"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/russkij-yazyk/parnye-soglasnye-na-konce-slova/",
+"title": "Парные согласные на конце слова: как проверить букву",
+"published": "2026-12-13",
+"author": "evgeniya-rybalko",
+"where": "1 класс, русский язык",
+"section": "Орфография и пунктуация"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/4-klass/russkij-yazyk/narechie/",
+"title": "Наречие: значение, вопросы, как образуется",
+"published": "2026-12-13",
+"author": "evgeniya-rybalko",
+"where": "4 класс, русский язык",
+"section": "Морфология"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/2-klass/literaturnoe-chtenie/stihi-ob-oseni-tyutchev-balmont-pleshcheev-fet/",
+"title": "Стихи об осени: Тютчев, Бальмонт, Плещеев, Фет",
+"published": "2026-12-14",
+"author": "anna-gromyko",
+"where": "2 класс, литературное чтение",
+"section": "Звуки и краски родной природы в разные времена года"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/literaturnoe-chtenie/pejzazh-bunin-pervyj-sneg-drozhzhin-zimnij-den/",
+"title": "Пейзаж: И. А. Бунин «Первый снег», С. Д. Дрожжин «Зимний день»",
+"published": "2026-12-14",
+"author": "anna-gromyko",
+"where": "3 класс, литературное чтение",
+"section": "Картины природы и произведения о животных"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/matematika/chisla-ot-11-do-20/",
+"title": "Числа от 11 до 20: чтение, запись, сравнение",
+"published": "2026-12-14",
+"author": "ekaterina-zhuntova",
+"where": "1 класс, математика",
+"section": "Числа и величины"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/matematika/millimetr-i-kilometr/",
+"title": "Длина: миллиметр и километр, соотношение в пределах тысячи",
+"published": "2026-12-14",
+"author": "ekaterina-zhuntova",
+"where": "3 класс, математика",
+"section": "Числа и величины"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/okruzhayushhij-mir/chto-takoe-okruzhayushchij-mir/",
+"title": "Что такое окружающий мир и что природа даёт человеку",
+"published": "2026-12-14",
+"author": "evgeniya-rybalko",
+"where": "1 класс, окружающий мир",
+"section": "Природа и человек"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/2-klass/russkij-yazyk/logicheskoe-udarenie/",
+"title": "Логическое ударение в предложении",
+"published": "2026-12-14",
+"author": "evgeniya-rybalko",
+"where": "2 класс, русский язык",
+"section": "Синтаксис"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/4-klass/russkij-yazyk/samostoyatelnye-i-sluzhebnye-chasti-rechi/",
+"title": "Самостоятельные и служебные части речи",
+"published": "2026-12-14",
+"author": "evgeniya-rybalko",
+"where": "4 класс, русский язык",
+"section": "Морфология"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/literaturnoe-chtenie/bukva-ya-dvojnaya-rol/",
+"title": "Буква Я: звуки [й’а] и [’а], двойная роль буквы",
+"published": "2026-12-15",
+"author": "anna-gromyko",
+"where": "1 класс, литературное чтение",
+"section": "Обучение грамоте"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/2-klass/literaturnoe-chtenie/zimove-zverej-i-skazka-hvost/",
+"title": "Сказки народов России: «Зимовье зверей», чукотская сказка «Хвост»",
+"published": "2026-12-15",
+"author": "anna-gromyko",
+"where": "2 класс, литературное чтение",
+"section": "Фольклор (устное народное творчество)"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/matematika/chislo-i-cifra-0/",
+"title": "Число и цифра 0 при измерении и вычислении",
+"published": "2026-12-15",
+"author": "ekaterina-zhuntova",
+"where": "1 класс, математика",
+"section": "Числа и величины"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/matematika/sekunda-nachalo-okonchanie-prodolzhitelnost/",
+"title": "Время: секунда, начало, окончание и продолжительность события",
+"published": "2026-12-15",
+"author": "ekaterina-zhuntova",
+"where": "3 класс, математика",
+"section": "Числа и величины"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/okruzhayushhij-mir/goroda-zolotogo-kolca/",
+"title": "Города Золотого кольца России",
+"published": "2026-12-15",
+"author": "evgeniya-rybalko",
+"where": "3 класс, окружающий мир",
+"section": "Наша родина — Российская Федерация"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/2-klass/russkij-yazyk/vidy-predlozhenij-po-celi-vyskazyvaniya/",
+"title": "Виды предложений по цели высказывания и интонации",
+"published": "2026-12-15",
+"author": "evgeniya-rybalko",
+"where": "2 класс, русский язык",
+"section": "Синтаксис"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/4-klass/russkij-yazyk/soyuz-kak-chast-rechi/",
+"title": "Союз как часть речи: союзы и, а, но",
+"published": "2026-12-15",
 "author": "evgeniya-rybalko",
 "where": "4 класс, русский язык",
 "section": "Морфология"

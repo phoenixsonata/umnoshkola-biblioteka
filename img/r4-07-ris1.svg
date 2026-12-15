@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 660" width="800" height="660"><rect width="800" height="660" fill="#ffffff"/><text x="400" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" fill="#1b2942" font-weight="bold">Ёжик нашёл в траве большое яблоко,</text>
+<text x="400" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" fill="#1b2942" font-weight="bold">но не съел его</text>
+<rect x="89.0" y="150" width="138" height="70" rx="12" fill="#e8eefb" stroke="#17744a" stroke-width="5"/>
+<text x="158.0" y="135" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#17744a" font-weight="bold">кто?</text>
+<text x="158.0" y="198" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" fill="#1b2942" font-weight="bold">Ёжик</text>
+<rect x="245.0" y="150" width="195" height="70" rx="12" fill="#e8eefb" stroke="#17744a" stroke-width="5"/>
+<text x="342.5" y="135" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#17744a" font-weight="bold">что сделал?</text>
+<text x="342.5" y="198" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" fill="#1b2942" font-weight="bold">нашёл</text>
+<circle cx="493.0" cy="185" r="38" fill="#fff6d6" stroke="#cf3f55" stroke-width="5"/>
+<text x="493.0" y="198" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" fill="#1b2942" font-weight="bold">в</text>
+<rect x="546.0" y="150" width="165" height="70" rx="12" fill="#e8eefb" stroke="#17744a" stroke-width="5"/>
+<text x="628.5" y="135" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#17744a" font-weight="bold">где?</text>
+<text x="628.5" y="198" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" fill="#1b2942" font-weight="bold">траве</text>
+<rect x="134.5" y="300" width="219" height="70" rx="12" fill="#e8eefb" stroke="#17744a" stroke-width="5"/>
+<text x="244.0" y="285" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#17744a" font-weight="bold">какое?</text>
+<text x="244.0" y="348" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" fill="#1b2942" font-weight="bold">большое</text>
+<rect x="371.5" y="300" width="192" height="70" rx="12" fill="#e8eefb" stroke="#17744a" stroke-width="5"/>
+<text x="467.5" y="285" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#17744a" font-weight="bold">что?</text>
+<text x="467.5" y="348" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" fill="#1b2942" font-weight="bold">яблоко</text>
+<circle cx="623.5" cy="335" r="42.0" fill="#fff6d6" stroke="#cf3f55" stroke-width="5"/>
+<text x="623.5" y="348" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" fill="#1b2942" font-weight="bold">но</text>
+<circle cx="229.0" cy="485" r="42.0" fill="#fff6d6" stroke="#cf3f55" stroke-width="5"/>
+<text x="229.0" y="498" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" fill="#1b2942" font-weight="bold">не</text>
+<rect x="289.0" y="450" width="195" height="70" rx="12" fill="#e8eefb" stroke="#17744a" stroke-width="5"/>
+<text x="386.5" y="435" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#17744a" font-weight="bold">что сделал?</text>
+<text x="386.5" y="498" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" fill="#1b2942" font-weight="bold">съел</text>
+<rect x="502.0" y="450" width="111" height="70" rx="12" fill="#e8eefb" stroke="#17744a" stroke-width="5"/>
+<text x="557.5" y="435" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#17744a" font-weight="bold">кого?</text>
+<text x="557.5" y="498" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" fill="#1b2942" font-weight="bold">его</text>
+<rect x="60" y="560" width="30" height="30" rx="6" fill="#e8eefb" stroke="#17744a" stroke-width="4"/>
+<text x="105" y="585" text-anchor="start" font-family="Arial, sans-serif" font-size="26" fill="#1b2942">самостоятельные: есть вопрос</text>
+<circle cx="75" cy="620" r="16" fill="#fff6d6" stroke="#cf3f55" stroke-width="4"/>
+<text x="105" y="628" text-anchor="start" font-family="Arial, sans-serif" font-size="26" fill="#1b2942">служебные: вопроса нет</text></svg>

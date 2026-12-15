@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" font-family="Arial, sans-serif"><rect width="800" height="520" fill="#fff"/>
+<g stroke="#1b2942" stroke-width="3">
+<rect x="40" y="70" width="320" height="210" rx="14" fill="#fff6d6"/><rect x="440" y="70" width="320" height="210" rx="14" fill="#e8eefb"/></g>
+<rect x="165" y="170" width="70" height="100" fill="#8a5a2b"/><circle cx="200" cy="130" r="65" fill="#17744a"/>
+<g fill="#8a5a2b"><rect x="480" y="215" width="14" height="55"/><rect x="580" y="215" width="14" height="55"/><rect x="680" y="215" width="14" height="55"/></g>
+<g fill="#17744a"><circle cx="487" cy="190" r="32"/><circle cx="587" cy="190" r="32"/><circle cx="687" cy="190" r="32"/></g>
+<text x="200" y="345" font-size="40" font-weight="bold" fill="#1b2942" text-anchor="middle">дуб</text>
+<text x="200" y="400" font-size="32" fill="#1b2942" text-anchor="middle">слышим [п]</text>
+<text x="600" y="345" font-size="40" font-weight="bold" fill="#1b2942" text-anchor="middle">дубы</text>
+<text x="600" y="400" font-size="32" fill="#1b2942" text-anchor="middle">слышим [б]</text>
+<text x="200" y="450" font-size="30" fill="#cf3f55" text-anchor="middle" font-weight="bold">пишем б</text>
+<text x="600" y="450" font-size="30" fill="#cf3f55" text-anchor="middle" font-weight="bold">пишем б</text>
+</svg>

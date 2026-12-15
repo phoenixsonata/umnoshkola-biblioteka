@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" font-family="Arial, sans-serif"><rect width="800" height="520" fill="#fff"/>
+<rect x="20" y="20" width="760" height="270" rx="14" fill="#e8eefb"/>
+<g fill="#fff" stroke="#1b2942" stroke-width="3"><rect x="40" y="40" width="230" height="64" rx="32"/><rect x="285" y="40" width="230" height="64" rx="32"/><rect x="530" y="40" width="230" height="64" rx="32"/></g>
+<g font-size="30" font-weight="bold" fill="#2348a8" text-anchor="middle"><text x="155" y="68" font-size="26">Когда?</text><text x="155" y="96" font-size="26" font-weight="normal">сегодня</text><text x="400" y="68" font-size="26">Как?</text><text x="400" y="96" font-size="26" font-weight="normal">быстро</text><text x="645" y="68" font-size="26">Куда?</text><text x="645" y="96" font-size="26" font-weight="normal">вперёд</text></g>
+<g stroke="#2348a8" stroke-width="4" fill="#2348a8"><line x1="155" y1="106" x2="330" y2="190"/><line x1="400" y1="106" x2="400" y2="180"/><line x1="645" y1="106" x2="470" y2="190"/></g>
+<ellipse cx="400" cy="235" rx="90" ry="40" fill="#cfd4dc" stroke="#1b2942" stroke-width="3"/><circle cx="480" cy="205" r="28" fill="#cfd4dc" stroke="#1b2942" stroke-width="3"/><ellipse cx="478" cy="165" rx="9" ry="34" fill="#cfd4dc" stroke="#1b2942" stroke-width="3"/><ellipse cx="500" cy="167" rx="9" ry="34" fill="#cfd4dc" stroke="#1b2942" stroke-width="3"/>
+<circle cx="488" cy="200" r="4" fill="#1b2942"/><circle cx="312" cy="228" r="16" fill="#fff" stroke="#1b2942" stroke-width="3"/><line x1="60" y1="285" x2="740" y2="285" stroke="#17744a" stroke-width="6"/>
+<text x="400" y="380" font-size="34" font-weight="bold" fill="#1b2942" text-anchor="middle">Сегодня заяц быстро побежал вперёд</text>
+</svg>

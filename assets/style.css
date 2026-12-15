@@ -520,3 +520,8 @@ a.plashka:hover { transform: translateX(3px); }
   .env { background: none; }
   .answer { display: block; }
 }
+
+/* Заявка Битрикс24 в карточке школы (14.12.2026); сама форма рисуется Битрикс24 в цветах, заданных в настройках формы */
+.school__form { margin: 4px 0 22px; padding-top: 18px; border-top: 2px solid var(--lav); }
+.school__form .school__form-title { margin: 0 0 6px; font-weight: 700; font-size: 20px; }
+.school__card .school__form-note { margin: 0 0 12px; font-size: 15px; color: var(--ink-soft); }
