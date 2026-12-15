@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="800" height="320"><rect width="800" height="320" fill="#ffffff"/>
+<text x="400" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" fill="#1b2942" font-weight="bold">Петя катался на коньках, а Оля каталась на санках</text>
+<rect x="60" y="90" width="280" height="150" rx="14" fill="#e8eefb" stroke="#2348a8" stroke-width="4"/>
+<text x="200" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" fill="#1b2942" font-weight="bold">Петя</text>
+<text x="200" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" fill="#2348a8">на коньках</text>
+<rect x="460" y="90" width="280" height="150" rx="14" fill="#e8eefb" stroke="#2348a8" stroke-width="4"/>
+<text x="600" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" fill="#1b2942" font-weight="bold">Оля</text>
+<text x="600" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" fill="#2348a8">на санках</text>
+<rect x="345" y="105" width="110" height="120" rx="16" fill="#fff6d6" stroke="#cf3f55" stroke-width="5"/>
+<text x="400" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="84" fill="#cf3f55" font-weight="bold">а</text>
+<text x="400" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#1b2942">разное, не удивляет — союз «а»</text></svg>

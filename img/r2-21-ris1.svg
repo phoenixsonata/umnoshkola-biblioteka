@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 410" width="800" height="410"><rect width="800" height="410" fill="#ffffff"/>
+<rect x="40" y="30" width="720" height="105" rx="14" fill="#e8eefb" stroke="#2348a8" stroke-width="4"/>
+<text x="70" y="78" text-anchor="start" font-family="Arial, sans-serif" font-size="34" fill="#1b2942" font-weight="bold">«Выпал снег.»</text>
+<text x="70" y="118" text-anchor="start" font-family="Arial, sans-serif" font-size="28" fill="#2348a8">сообщает — повествовательное</text>
+<rect x="40" y="155" width="720" height="105" rx="14" fill="#e8eefb" stroke="#17744a" stroke-width="4"/>
+<text x="70" y="203" text-anchor="start" font-family="Arial, sans-serif" font-size="34" fill="#1b2942" font-weight="bold">«Выпал снег?»</text>
+<text x="70" y="243" text-anchor="start" font-family="Arial, sans-serif" font-size="28" fill="#17744a">спрашивает — вопросительное</text>
+<rect x="40" y="280" width="720" height="105" rx="14" fill="#e8eefb" stroke="#cf3f55" stroke-width="4"/>
+<text x="70" y="328" text-anchor="start" font-family="Arial, sans-serif" font-size="34" fill="#1b2942" font-weight="bold">«Пойдём лепить снеговика.»</text>
+<text x="70" y="368" text-anchor="start" font-family="Arial, sans-serif" font-size="28" fill="#cf3f55">зовёт — побудительное</text></svg>

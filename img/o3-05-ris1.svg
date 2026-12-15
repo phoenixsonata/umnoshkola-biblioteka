@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640"><rect width="800" height="640" fill="#ffffff"/>
+<polyline points="310,460 261,355 291,242 386,176 502,186 584,268 594,384 528,479 415,509 310,460" fill="none" stroke="#1b2942" stroke-width="4"/>
+<polyline points="412,106 502,186 584,268" fill="none" stroke="#3b8be0" stroke-width="9" opacity="0.8"/>
+<line x1="502" y1="186" x2="412" y2="106" stroke="#cf3f55" stroke-width="3" stroke-dasharray="10 8"/>
+<circle cx="412" cy="106" r="12" fill="#ffffff" stroke="#cf3f55" stroke-width="4"/>
+<text x="411.8451044959189" y="81.92767620376952" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#cf3f55" font-weight="bold">Углич</text>
+<circle cx="310" cy="460" r="14" fill="#cf3f55" stroke="#ffffff" stroke-width="3"/>
+<text x="287.7918471982869" y="469.2081528017131" text-anchor="end" font-family="Arial, sans-serif" font-size="28" fill="#cf3f55" font-weight="bold">Москва</text>
+<circle cx="261" cy="355" r="14" fill="#2348a8" stroke="#ffffff" stroke-width="3"/>
+<text x="238.64690132440325" y="363.8164762671019" text-anchor="end" font-family="Arial, sans-serif" font-size="28" fill="#1b2942" font-weight="bold">Сергиев Посад</text>
+<circle cx="291" cy="242" r="14" fill="#2348a8" stroke="#ffffff" stroke-width="3"/>
+<text x="268.7441524708714" y="240.49200582032216" text-anchor="end" font-family="Arial, sans-serif" font-size="28" fill="#1b2942" font-weight="bold">Переславль-</text>
+<text x="268.7441524708714" y="272.49200582032216" text-anchor="end" font-family="Arial, sans-serif" font-size="28" fill="#1b2942" font-weight="bold">Залесский</text>
+<circle cx="386" cy="176" r="14" fill="#2348a8" stroke="#ffffff" stroke-width="3"/>
+<text x="364.00076233257147" y="184.79260953085839" text-anchor="end" font-family="Arial, sans-serif" font-size="28" fill="#1b2942" font-weight="bold">Ростов Великий</text>
+<circle cx="502" cy="186" r="14" fill="#2348a8" stroke="#ffffff" stroke-width="3"/>
+<text x="523.8451044959189" y="194.92767620376952" text-anchor="start" font-family="Arial, sans-serif" font-size="28" fill="#1b2942" font-weight="bold">Ярославль</text>
+<circle cx="584" cy="268" r="14" fill="#2348a8" stroke="#ffffff" stroke-width="3"/>
+<text x="606.0723237962305" y="277.15489550408114" text-anchor="start" font-family="Arial, sans-serif" font-size="28" fill="#1b2942" font-weight="bold">Кострома</text>
+<circle cx="594" cy="384" r="14" fill="#2348a8" stroke="#ffffff" stroke-width="3"/>
+<text x="616.2073904691416" y="392.9992376674284" text-anchor="start" font-family="Arial, sans-serif" font-size="28" fill="#1b2942" font-weight="bold">Иваново</text>
+<circle cx="528" cy="479" r="14" fill="#2348a8" stroke="#ffffff" stroke-width="3"/>
+<text x="549.5079941796779" y="488.2558475291286" text-anchor="start" font-family="Arial, sans-serif" font-size="28" fill="#1b2942" font-weight="bold">Суздаль</text>
+<circle cx="415" cy="509" r="14" fill="#2348a8" stroke="#ffffff" stroke-width="3"/>
+<text x="393.18352373289815" y="518.3530986755968" text-anchor="end" font-family="Arial, sans-serif" font-size="28" fill="#1b2942" font-weight="bold">Владимир</text>
+<line x1="480" y1="600" x2="540" y2="600" stroke="#3b8be0" stroke-width="9"/><text x="555" y="610" text-anchor="start" font-family="Arial, sans-serif" font-size="28" fill="#3b8be0" font-weight="bold">река Волга</text>
+<text x="30" y="610" text-anchor="start" font-family="Arial, sans-serif" font-size="32" fill="#1b2942" font-weight="bold">Золотое кольцо</text></svg>

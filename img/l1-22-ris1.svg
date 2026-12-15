@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 370" width="800" height="370"><rect width="800" height="370" fill="#ffffff"/>
+<circle cx="400" cy="75" r="62" fill="#dff1e4" stroke="#17744a" stroke-width="4"/>
+<circle cx="368" cy="60" r="12" fill="#cf3f55"/>
+<circle cx="425" cy="52" r="12" fill="#cf3f55"/>
+<circle cx="392" cy="92" r="12" fill="#cf3f55"/>
+<circle cx="438" cy="95" r="12" fill="#cf3f55"/>
+<rect x="388" y="135" width="24" height="45" fill="#8a5a2b"/>
+<text x="230" y="250" text-anchor="middle" font-family="Arial, sans-serif" font-size="64" fill="#cf3f55" font-weight="bold">я</text>
+<text x="300" y="250" text-anchor="middle" font-family="Arial, sans-serif" font-size="64" fill="#1b2942" font-weight="bold">-</text>
+<text x="400" y="250" text-anchor="middle" font-family="Arial, sans-serif" font-size="64" fill="#1b2942" font-weight="bold">бло</text>
+<text x="500" y="250" text-anchor="middle" font-family="Arial, sans-serif" font-size="64" fill="#1b2942" font-weight="bold">-</text>
+<text x="570" y="250" text-anchor="middle" font-family="Arial, sans-serif" font-size="64" fill="#2348a8" font-weight="bold">ня</text>
+<text x="230" y="300" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" fill="#cf3f55" font-weight="bold">[й’] [а]</text>
+<text x="230" y="336" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#cf3f55">два звука</text>
+<text x="570" y="300" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" fill="#2348a8" font-weight="bold">[н’] + [а]</text>
+<text x="570" y="336" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#2348a8">мягкий + гласный</text></svg>
