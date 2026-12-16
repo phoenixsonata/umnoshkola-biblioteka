@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15",
+"updated": "2026-12-16",
 "authors": [
 {
 "id": "ekaterina-zhuntova",
@@ -1217,6 +1217,62 @@
 "author": "evgeniya-rybalko",
 "where": "4 класс, русский язык",
 "section": "Морфология"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/literaturnoe-chtenie/bukva-d-zvuki-d/",
+"title": "Буква Д: звуки [д] и [д'], сравнение с [т]",
+"published": "2026-12-16",
+"author": "anna-gromyko",
+"where": "1 класс, литературное чтение",
+"section": "Обучение грамоте"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/2-klass/literaturnoe-chtenie/snegurochka-i-gusi-lebedi/",
+"title": "Волшебные сказки: «Снегурочка», «Гуси-лебеди»",
+"published": "2026-12-16",
+"author": "anna-gromyko",
+"where": "2 класс, литературное чтение",
+"section": "Фольклор (устное народное творчество)"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/matematika/edinica-scheta-i-desyatok/",
+"title": "Единица счёта и десяток: запись результата счёта цифрами",
+"published": "2026-12-16",
+"author": "ekaterina-zhuntova",
+"where": "1 класс, математика",
+"section": "Числа и величины"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/matematika/rubl-kopejka-cena-kolichestvo-stoimost/",
+"title": "Стоимость: рубль и копейка, соотношение цены, количества и стоимости",
+"published": "2026-12-16",
+"author": "ekaterina-zhuntova",
+"where": "3 класс, математика",
+"section": "Числа и величины"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/okruzhayushhij-mir/pamyatniki-kultury-rossii/",
+"title": "Уникальные памятники культуры России: Кремль, Петербург, Кижи",
+"published": "2026-12-16",
+"author": "evgeniya-rybalko",
+"where": "3 класс, окружающий мир",
+"section": "Наша родина — Российская Федерация"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/2-klass/russkij-yazyk/predlozhenie-i-svyaz-slov/",
+"title": "Предложение и слово, связь слов в предложении",
+"published": "2026-12-16",
+"author": "evgeniya-rybalko",
+"where": "2 класс, русский язык",
+"section": "Синтаксис"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/4-klass/russkij-yazyk/osnova-slova-razbor-po-sostavu/",
+"title": "Основа слова, значение суффиксов и разбор слова по составу",
+"published": "2026-12-16",
+"author": "evgeniya-rybalko",
+"where": "4 класс, русский язык",
+"section": "Состав слова"
 }
 ]
 }
