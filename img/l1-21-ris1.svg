@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440"><rect width="800" height="440" fill="#ffffff"/>
+<g font-family="Arial, sans-serif" fill="#1b2942">
+<text x="200" y="50" text-anchor="middle" font-size="30" fill="#17744a" font-weight="bold">горло дрожит</text>
+<path d="M100 85 q25 -28 50 0 t50 0 t50 0 t50 0" fill="none" stroke="#17744a" stroke-width="6"/>
+<polygon points="110,190 200,115 290,190" fill="#cf3f55"/><rect x="130" y="190" width="140" height="100" fill="#fff6d6" stroke="#1b2942" stroke-width="4"/><rect x="185" y="220" width="30" height="70" fill="#2348a8"/><rect x="145" y="205" width="30" height="30" fill="#e8eefb" stroke="#1b2942" stroke-width="3"/>
+<text x="200" y="335" text-anchor="middle" font-size="40" font-weight="bold">дом</text>
+<text x="200" y="415" text-anchor="middle" font-size="64" font-weight="bold" fill="#cf3f55">д</text>
+<text x="600" y="50" text-anchor="middle" font-size="30" fill="#2348a8" font-weight="bold">не дрожит</text>
+<path d="M500 85 L700 85" fill="none" stroke="#2348a8" stroke-width="6"/>
+<rect x="540" y="115" width="120" height="175" rx="6" fill="#2348a8"/><rect x="552" y="115" width="14" height="175" fill="#1b2942"/>
+<rect x="574" y="160" width="76" height="46" fill="#fff6d6" stroke="#1b2942" stroke-width="2"/>
+<text x="612" y="192" text-anchor="middle" font-size="24" font-weight="bold">Том 1</text>
+<text x="600" y="335" text-anchor="middle" font-size="40" font-weight="bold">том</text>
+<text x="600" y="415" text-anchor="middle" font-size="64" font-weight="bold" fill="#cf3f55">т</text>
+</g></svg>

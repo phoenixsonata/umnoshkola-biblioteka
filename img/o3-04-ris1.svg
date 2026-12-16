@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500"><rect width="800" height="500" fill="#ffffff"/>
+<rect x="10" y="10" width="780" height="300" rx="14" fill="#fff6d6" stroke="#1b2942" stroke-width="4"/>
+<g font-family="Arial, sans-serif" font-size="28" fill="#1b2942" text-anchor="middle" font-weight="bold">
+<rect x="30" y="30" width="230" height="250" fill="#ffffff" stroke="#2348a8" stroke-width="4"/><rect x="40" y="40" width="210" height="150" fill="#e8eefb"/>
+<rect x="40" y="150" width="210" height="40" fill="#cf3f55"/><rect x="40" y="132" width="210" height="18" fill="#cf3f55"/>
+<rect x="125" y="70" width="40" height="62" fill="#cf3f55"/><polygon points="120,70 145,38 170,70" fill="#17744a"/><circle cx="145" cy="100" r="11" fill="#ffffff" stroke="#1b2942" stroke-width="2"/>
+<text x="145" y="240">Москва.</text><text x="145" y="270">Кремль</text>
+<rect x="285" y="30" width="230" height="250" fill="#ffffff" stroke="#2348a8" stroke-width="4"/><rect x="295" y="40" width="210" height="100" fill="#e8eefb"/>
+<rect x="295" y="140" width="210" height="50" fill="#9fc3e6"/><rect x="310" y="85" width="180" height="55" fill="#17744a"/><polygon points="305,85 400,55 495,85" fill="#ffffff" stroke="#17744a" stroke-width="3"/>
+<g fill="#ffffff"><rect x="325" y="100" width="14" height="26"/><rect x="355" y="100" width="14" height="26"/><rect x="385" y="100" width="14" height="26"/><rect x="415" y="100" width="14" height="26"/><rect x="445" y="100" width="14" height="26"/></g>
+<text x="400" y="232" font-size="25">Санкт-Петербург.</text><text x="400" y="266">Эрмитаж</text>
+<rect x="540" y="30" width="230" height="250" fill="#ffffff" stroke="#2348a8" stroke-width="4"/><rect x="550" y="40" width="210" height="100" fill="#e8eefb"/>
+<rect x="550" y="150" width="210" height="40" fill="#9fc3e6"/><rect x="550" y="140" width="210" height="14" fill="#17744a"/>
+<rect x="625" y="95" width="60" height="45" fill="#b57a3d"/><polygon points="620,95 655,75 690,95" fill="#7c5426"/><circle cx="655" cy="68" r="9" fill="#7c5426"/><circle cx="635" cy="82" r="7" fill="#7c5426"/><circle cx="675" cy="82" r="7" fill="#7c5426"/><circle cx="655" cy="55" r="6" fill="#7c5426"/>
+<text x="655" y="248">Кижи</text></g>
+<g font-family="Arial, sans-serif" font-size="28" fill="#cf3f55" font-weight="bold"><text x="45" y="64" text-anchor="start">1</text><text x="300" y="64">2</text><text x="555" y="64">3</text></g>
+<g transform="translate(0,-60)"><path d="M60 430 Q40 470 90 510 Q250 545 400 535 Q640 548 745 500 Q770 440 700 420 Q500 400 380 415 Q200 395 60 430Z" fill="#e8eefb" stroke="#2348a8" stroke-width="4"/>
+<g font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#ffffff" text-anchor="middle">
+<circle cx="385" cy="505" r="20" fill="#cf3f55"/><text x="385" y="515">1</text>
+<circle cx="295" cy="470" r="20" fill="#cf3f55"/><text x="295" y="480">2</text>
+<circle cx="365" cy="442" r="20" fill="#cf3f55"/><text x="365" y="452">3</text>
+</g>
+<text x="400" y="395" font-family="Arial, sans-serif" font-size="28" fill="#1b2942" text-anchor="middle">Города на карте России</text>
+</g></svg>

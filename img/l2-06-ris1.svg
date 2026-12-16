@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440"><rect width="800" height="440" fill="#ffffff"/>
+<rect x="0" y="120" width="800" height="320" fill="#e6f3dc"/>
+<rect x="560" y="90" width="240" height="150" fill="#1d4a34"/>
+<g fill="#17744a"><polygon points="580,200 610,100 640,200"/><polygon points="640,200 675,85 710,200"/><polygon points="705,200 740,100 775,200"/></g>
+<path d="M0 330 Q200 290 400 330 T800 300 L800 360 Q600 395 400 372 T0 380Z" fill="#f2d3a0"/>
+<g fill="#1b2942" font-family="Arial, sans-serif"><path d="M590 60 q15 -20 30 0 q15 -20 30 0" fill="none" stroke="#1b2942" stroke-width="4"/><path d="M670 40 q15 -20 30 0 q15 -20 30 0" fill="none" stroke="#1b2942" stroke-width="4"/><path d="M520 30 q15 -20 30 0 q15 -20 30 0" fill="none" stroke="#1b2942" stroke-width="4"/></g>
+<circle cx="45" cy="300" r="16" fill="#f2d3a0" stroke="#1b2942" stroke-width="3"/><polygon points="45,316 25,350 65,350" fill="#cf3f55"/>
+<rect x="105" y="270" width="70" height="60" fill="#ffffff" stroke="#1b2942" stroke-width="4"/><rect x="125" y="290" width="30" height="40" fill="#1b2942"/><circle cx="140" cy="255" r="14" fill="#f4b04a" stroke="#1b2942" stroke-width="3"/>
+<rect x="255" y="285" width="14" height="50" fill="#7c5426"/><circle cx="262" cy="260" r="40" fill="#17744a"/><circle cx="245" cy="258" r="6" fill="#cf3f55"/><circle cx="275" cy="248" r="6" fill="#cf3f55"/><circle cx="268" cy="275" r="6" fill="#cf3f55"/>
+<path d="M395 245 Q440 290 410 330 Q385 365 405 400 L460 400 Q440 365 465 330 Q495 290 450 245Z" fill="#9fc3e6"/><path d="M385 245 L395 245 Q440 290 410 330 Q385 365 405 400 L395 400 Q370 365 395 330 Q420 290 385 245Z" fill="#f4e3a0"/><path d="M450 245 L462 245 Q505 290 475 330 Q450 365 470 400 L460 400 Q440 365 465 330 Q495 290 450 245Z" fill="#f4e3a0"/>
+<ellipse cx="540" cy="345" rx="26" ry="16" fill="#8a5a33"/><circle cx="562" cy="347" r="7" fill="#8a5a33"/>
+<rect x="650" y="205" width="64" height="40" fill="#b57a3d"/><polygon points="642,205 682,170 722,205" fill="#7c5426"/><rect x="672" y="222" width="20" height="23" fill="#1b2942"/>
+<g font-family="Arial, sans-serif" font-size="28" fill="#1b2942" font-weight="bold" text-anchor="middle">
+<g fill="#cf3f55"><circle cx="140" cy="212" r="17"/><circle cx="262" cy="205" r="17"/><circle cx="440" cy="225" r="17"/></g>
+<g fill="#ffffff"><text x="140" y="222">1</text><text x="262" y="215">2</text><text x="440" y="235">3</text></g>
+<text x="130" y="425">1 — печка</text><text x="310" y="425">2 — яблоня</text><text x="490" y="425">3 — речка</text></g>
+</svg>

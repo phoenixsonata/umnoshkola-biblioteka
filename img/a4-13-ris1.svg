@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500"><rect width="800" height="500" fill="#ffffff"/>
+<rect x="340" y="190" width="120" height="130" rx="14" fill="#cf3f55"/><rect x="340" y="245" width="120" height="10" fill="#ffffff"/>
+<rect x="350" y="320" width="40" height="110" fill="#2348a8"/><rect x="410" y="320" width="40" height="110" fill="#2348a8"/>
+<rect x="340" y="430" width="50" height="14" rx="6" fill="#1b2942"/><rect x="410" y="430" width="50" height="14" rx="6" fill="#1b2942"/>
+<rect x="305" y="195" width="35" height="95" rx="14" fill="#f2d3a0"/><rect x="460" y="195" width="35" height="95" rx="14" fill="#f2d3a0"/>
+<circle cx="400" cy="130" r="52" fill="#f2d3a0"/><path d="M350 125 Q352 70 400 72 Q448 70 450 125 Q420 100 400 105 Q380 100 350 125Z" fill="#f5d36b"/>
+<circle cx="380" cy="135" r="7" fill="#2348a8"/><circle cx="420" cy="135" r="7" fill="#2348a8"/><path d="M382 158 Q400 172 418 158" fill="none" stroke="#1b2942" stroke-width="4"/>
+<circle cx="520" cy="455" r="30" fill="#ffffff" stroke="#1b2942" stroke-width="4"/><polygon points="520,442 533,451 528,466 512,466 507,451" fill="#1b2942"/>
+<g fill="none" stroke="#1b2942" stroke-width="3"><line x1="250" y1="110" x2="305" y2="150"/><line x1="250" y1="260" x2="338" y2="270"/><line x1="480" y1="100" x2="560" y2="95"/><line x1="460" y1="135" x2="560" y2="170"/></g>
+<g font-family="Arial, sans-serif" font-size="32" fill="#1b2942" font-weight="bold">
+<text x="195" y="115" text-anchor="middle">tall</text><text x="195" y="265" text-anchor="middle">slim</text>
+<text x="565" y="100">short fair hair</text><text x="565" y="185">blue eyes</text></g>
+<ellipse cx="130" cy="395" rx="115" ry="62" fill="#fff6d6" stroke="#cf3f55" stroke-width="4"/>
+<circle cx="262" cy="405" r="10" fill="#fff6d6" stroke="#cf3f55" stroke-width="3"/><circle cx="292" cy="415" r="6" fill="#fff6d6" stroke="#cf3f55" stroke-width="3"/>
+<path d="M58 400 C38 385 36 366 49 362 C55 360 58 364 58 368 C58 364 62 360 68 362 C80 366 78 385 58 400Z" fill="#cf3f55"/>
+<g font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#1b2942"><text x="90" y="392">kind</text><text x="90" y="430">funny</text></g>
+</svg>

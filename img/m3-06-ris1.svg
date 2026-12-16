@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440"><rect width="800" height="440" fill="#ffffff"/>
+<rect x="40" y="290" width="340" height="110" fill="#e8eefb" stroke="#2348a8" stroke-width="4"/>
+<rect x="20" y="262" width="380" height="30" fill="#e8eefb" stroke="#2348a8" stroke-width="4"/>
+<g font-family="Arial, sans-serif" font-weight="bold"><rect x="50" y="130" width="150" height="60" rx="6" fill="#17744a"/><rect x="82" y="144" width="86" height="32" rx="5" fill="#fff6d6" stroke="#cf3f55" stroke-width="3"/><text x="125" y="168" text-anchor="middle" fill="#1b2942" font-size="26">15 р.</text><rect x="220" y="130" width="150" height="60" rx="6" fill="#17744a"/><rect x="252" y="144" width="86" height="32" rx="5" fill="#fff6d6" stroke="#cf3f55" stroke-width="3"/><text x="295" y="168" text-anchor="middle" fill="#1b2942" font-size="26">15 р.</text><rect x="50" y="200" width="150" height="60" rx="6" fill="#17744a"/><rect x="82" y="214" width="86" height="32" rx="5" fill="#fff6d6" stroke="#cf3f55" stroke-width="3"/><text x="125" y="238" text-anchor="middle" fill="#1b2942" font-size="26">15 р.</text><rect x="220" y="200" width="150" height="60" rx="6" fill="#17744a"/><rect x="252" y="214" width="86" height="32" rx="5" fill="#fff6d6" stroke="#cf3f55" stroke-width="3"/><text x="295" y="238" text-anchor="middle" fill="#1b2942" font-size="26">15 р.</text>
+<circle cx="210" cy="50" r="26" fill="#f2d3a0" stroke="#1b2942" stroke-width="3"/><rect x="190" y="76" width="40" height="30" rx="8" fill="#cf3f55"/>
+<text x="250" y="62" font-size="28" fill="#1b2942">Маша</text>
+<text x="210" y="355" text-anchor="middle" font-size="28" fill="#1b2942">4 тетради</text></g>
+<g font-family="Arial, sans-serif" font-size="30">
+<rect x="430" y="80" width="350" height="64" fill="#e8eefb" stroke="#2348a8" stroke-width="3"/><rect x="430" y="144" width="350" height="64" fill="#ffffff" stroke="#2348a8" stroke-width="3"/><rect x="430" y="208" width="350" height="64" fill="#fff6d6" stroke="#2348a8" stroke-width="3"/>
+<line x1="650" y1="80" x2="650" y2="272" stroke="#2348a8" stroke-width="3"/>
+<text x="445" y="123" fill="#1b2942" font-weight="bold">Цена</text><text x="665" y="123" fill="#1b2942">15 р.</text>
+<text x="445" y="187" fill="#1b2942" font-weight="bold">Количество</text><text x="665" y="187" fill="#1b2942">4 шт.</text>
+<text x="445" y="251" fill="#1b2942" font-weight="bold">Стоимость</text><text x="665" y="251" fill="#cf3f55" font-weight="bold">? р.</text>
+<text x="605" y="385" text-anchor="middle" fill="#cf3f55" font-size="44" font-weight="bold">15 · 4 = 60</text>
+</g>
+<path d="M605 285 L605 310" stroke="#cf3f55" stroke-width="5"/><polygon points="593,306 617,306 605,324" fill="#cf3f55"/>
+</svg>
