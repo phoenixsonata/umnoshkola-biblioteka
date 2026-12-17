@@ -525,3 +525,6 @@ a.plashka:hover { transform: translateX(3px); }
 .school__form { margin: 4px 0 22px; padding-top: 18px; border-top: 2px solid var(--lav); }
 .school__form .school__form-title { margin: 0 0 6px; font-weight: 700; font-size: 20px; }
 .school__card .school__form-note { margin: 0 0 12px; font-size: 15px; color: var(--ink-soft); }
+
+/* Знак ударения над Я, Ю, я, ю: в Montserrat у этих букв нет точки привязки, знак уезжает на соседнюю букву */
+.st { font-family: "Segoe UI", Arial, "Helvetica Neue", Roboto, "Liberation Sans", "DejaVu Sans", sans-serif; }

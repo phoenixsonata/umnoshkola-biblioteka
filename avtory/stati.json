@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16",
+"updated": "2026-12-17",
 "authors": [
 {
 "id": "ekaterina-zhuntova",
@@ -1273,6 +1273,62 @@
 "author": "evgeniya-rybalko",
 "where": "4 класс, русский язык",
 "section": "Состав слова"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/2-klass/literaturnoe-chtenie/lisa-i-zhuravl-petushok/",
+"title": "Сказки о животных: «Петушок и бобовое зёрнышко», «Лиса и журавль»",
+"published": "2026-12-17",
+"author": "anna-gromyko",
+"where": "2 класс, литературное чтение",
+"section": "Фольклор (устное народное творчество)"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/literaturnoe-chtenie/nekrasov-slavnaya-osen-moroz-voevoda/",
+"title": "Н.А. Некрасов «Железная дорога», «Не ветер бушует над бором...»",
+"published": "2026-12-17",
+"author": "anna-gromyko",
+"where": "3 класс, литературное чтение",
+"section": "Картины природы и произведения о животных"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/matematika/gramm-i-kilogramm/",
+"title": "Масса: грамм и килограмм, отношение «тяжелее/легче на/в»",
+"published": "2026-12-17",
+"author": "ekaterina-zhuntova",
+"where": "3 класс, математика",
+"section": "Числа и величины"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/4-klass/matematika/umnozhenie-mnogoznachnogo-na-odnoznachnoe/",
+"title": "Письменное умножение многозначного числа на однозначное число",
+"published": "2026-12-17",
+"author": "ekaterina-zhuntova",
+"where": "4 класс, математика",
+"section": "Арифметические действия"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/okruzhayushhij-mir/narody-rossii-i-promysly/",
+"title": "Народы России и их декоративное творчество",
+"published": "2026-12-17",
+"author": "evgeniya-rybalko",
+"where": "1 класс, окружающий мир",
+"section": "Россия — наша Родина"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/russkij-yazyk/yazyk-i-rech/",
+"title": "Язык и речь: как люди общаются друг с другом",
+"published": "2026-12-17",
+"author": "evgeniya-rybalko",
+"where": "1 класс, русский язык",
+"section": "Общие сведения о языке"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/2-klass/russkij-yazyk/predlog-i-pristavka/",
+"title": "Предлог: как отличить от приставки и писать раздельно",
+"published": "2026-12-17",
+"author": "evgeniya-rybalko",
+"where": "2 класс, русский язык",
+"section": "Морфология"
 }
 ]
 }
