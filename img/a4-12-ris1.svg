@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480"><rect width="800" height="480" fill="#fff"/><g font-family="Arial, sans-serif">
+<rect x="30" y="20" width="400" height="440" rx="14" fill="#fff6d6" stroke="#2348a8" stroke-width="4"/>
+<rect x="30" y="20" width="400" height="76" rx="14" fill="#2348a8"/><rect x="30" y="70" width="400" height="26" fill="#2348a8"/>
+<text x="230" y="72" text-anchor="middle" font-size="42" font-weight="bold" fill="#fff">Monday</text>
+<rect x="30" y="96" width="400" height="90" fill="#fff" stroke="#2348a8" stroke-width="3"/>
+<text x="66" y="154" font-size="38" font-weight="bold" fill="#2348a8">1.</text>
+<text x="120" y="154" font-size="38" fill="#1b2942" font-weight="normal">Russian</text>
+<rect x="30" y="186" width="400" height="90" fill="#e8eefb" stroke="#2348a8" stroke-width="3"/>
+<text x="66" y="244" font-size="38" font-weight="bold" fill="#2348a8">2.</text>
+<text x="120" y="244" font-size="38" fill="#1b2942" font-weight="normal">Maths</text>
+<rect x="30" y="276" width="400" height="90" fill="#fff" stroke="#2348a8" stroke-width="3"/>
+<text x="66" y="334" font-size="38" font-weight="bold" fill="#2348a8">3.</text>
+<text x="120" y="334" font-size="38" fill="#cf3f55" font-weight="bold">English</text>
+<rect x="30" y="366" width="400" height="90" fill="#e8eefb" stroke="#2348a8" stroke-width="3"/>
+<text x="66" y="424" font-size="38" font-weight="bold" fill="#2348a8">4.</text>
+<text x="120" y="424" font-size="38" fill="#1b2942" font-weight="normal">PE</text>
+<path d="M380 337 C350 315 362 293 380 307 C398 293 410 315 380 337Z" fill="#cf3f55"/>
+<g transform="translate(500,20)"><rect x="40" y="40" width="190" height="200" rx="40" fill="#17744a" stroke="#1b2942" stroke-width="4"/><path d="M80 40 Q135 -10 190 40" fill="none" stroke="#1b2942" stroke-width="12"/><rect x="70" y="140" width="130" height="80" rx="16" fill="#0f5a37" stroke="#1b2942" stroke-width="3"/><rect x="120" y="150" width="30" height="14" rx="5" fill="#fff6d6"/><rect x="85" y="80" width="100" height="40" rx="10" fill="#e8eefb" stroke="#1b2942" stroke-width="3"/></g>
+<g transform="translate(545,345)"><path d="M0 20 L40 0 Q70 25 100 0 L140 20 L120 55 L104 46 V110 H36 V46 L20 55Z" fill="#e8eefb" stroke="#2348a8" stroke-width="4" stroke-linejoin="round"/><circle cx="70" cy="75" r="14" fill="#cf3f55"/></g>
+<rect x="480" y="440" width="0" height="0"/>
+<text x="615" y="296" text-anchor="middle" font-size="26" fill="#1b2942" font-weight="bold">I have to take</text><text x="615" y="328" text-anchor="middle" font-size="26" fill="#1b2942" font-weight="bold">my PE kit.</text>
+</g></svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520"><rect width="800" height="520" fill="#fff"/><g font-family="Arial, sans-serif">
+<g transform="translate(40,40)">
+<rect x="0" y="150" width="300" height="130" rx="18" fill="#e8eefb" stroke="#2348a8" stroke-width="5"/>
+<rect x="60" y="168" width="180" height="56" rx="8" fill="#1b2942"/>
+<text x="150" y="210" text-anchor="middle" font-size="40" font-weight="bold" fill="#fff6d6" font-family="Courier New, monospace">1000 г</text>
+<rect x="40" y="240" width="220" height="12" rx="6" fill="#2348a8"/>
+<path d="M30 150 Q150 128 270 150 Z" fill="#fff6d6" stroke="#2348a8" stroke-width="5" stroke-linejoin="round"/>
+<path d="M95 40 H205 L215 120 Q150 135 85 120 Z" fill="#fff6d6" stroke="#2348a8" stroke-width="4" stroke-linejoin="round"/><rect x="115" y="62" width="70" height="30" rx="4" fill="#fff" stroke="#cf3f55" stroke-width="3"/><path d="M130 77 H170" stroke="#cf3f55" stroke-width="5"/></g>
+<g transform="translate(460,40)">
+<rect x="0" y="150" width="300" height="130" rx="18" fill="#e8eefb" stroke="#2348a8" stroke-width="5"/>
+<rect x="60" y="168" width="180" height="56" rx="8" fill="#1b2942"/>
+<text x="150" y="210" text-anchor="middle" font-size="40" font-weight="bold" fill="#fff6d6" font-family="Courier New, monospace">200 г</text>
+<rect x="40" y="240" width="220" height="12" rx="6" fill="#2348a8"/>
+<path d="M30 150 Q150 128 270 150 Z" fill="#fff6d6" stroke="#2348a8" stroke-width="5" stroke-linejoin="round"/>
+<path d="M150 70 Q150 50 160 40" stroke="#1b2942" stroke-width="5" fill="none"/><path d="M160 48 Q185 32 195 50 Q175 58 160 48Z" fill="#17744a"/><path d="M150 70 Q120 52 105 85 Q100 130 150 140 Q200 130 195 85 Q180 52 150 70Z" fill="#cf3f55" stroke="#1b2942" stroke-width="3"/></g>
+<rect x="40" y="350" width="340" height="60" rx="8" fill="#fff6d6" stroke="#2348a8" stroke-width="3"/><text x="210" y="390" text-anchor="middle" font-size="28" fill="#1b2942">на сколько тяжелее?</text>
+<rect x="420" y="350" width="340" height="60" rx="8" fill="#fff6d6" stroke="#2348a8" stroke-width="3"/><text x="590" y="390" text-anchor="middle" font-size="26" fill="#1b2942">во сколько раз тяжелее?</text>
+<path d="M210 412 V436" stroke="#cf3f55" stroke-width="5"/><polygon points="198,432 222,432 210,450" fill="#cf3f55"/>
+<path d="M590 412 V436" stroke="#cf3f55" stroke-width="5"/><polygon points="578,432 602,432 590,450" fill="#cf3f55"/>
+<text x="210" y="490" text-anchor="middle" font-size="34" font-weight="bold" fill="#cf3f55">1000 − 200 = 800 (г)</text>
+<text x="590" y="490" text-anchor="middle" font-size="34" font-weight="bold" fill="#cf3f55">1000 : 200 = 5</text>
+</g></svg>
