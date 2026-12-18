@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520"><rect width="800" height="520" fill="#fff"/>
+<g font-family="Arial, sans-serif">
+<path d="M30 40 H110 L100 86 H40 Z" fill="#fff6d6" stroke="#2348a8" stroke-width="4" stroke-linejoin="round"/>
+<path d="M45 40 Q70 8 95 40" fill="none" stroke="#2348a8" stroke-width="4"/>
+<circle cx="52" cy="36" r="10" fill="#cf3f55"/><circle cx="72" cy="30" r="10" fill="#cf3f55"/><circle cx="92" cy="36" r="10" fill="#cf3f55"/>
+<text x="130" y="72" font-size="30" fill="#1b2942" font-weight="bold">248 в день · 36 дней</text>
+<rect x="350" y="244" width="240" height="64" rx="10" fill="#e8eefb" stroke="#2348a8" stroke-width="4"/>
+<rect x="350" y="314" width="180" height="64" rx="10" fill="#e8f5ee" stroke="#17744a" stroke-width="4"/>
+<rect x="532" y="314" width="58" height="64" rx="10" fill="#fff" stroke="#8a93a6" stroke-width="3" stroke-dasharray="7 6"/>
+<text x="20" y="258" font-size="28" fill="#2348a8" font-weight="bold">умножили на</text><text x="20" y="290" font-size="28" fill="#2348a8" font-weight="bold">6 единиц</text>
+<text x="20" y="336" font-size="28" fill="#17744a" font-weight="bold">умножили на 3</text>
+<text x="20" y="368" font-size="28" fill="#17744a" font-weight="bold">десятка — пишем</text>
+<text x="20" y="400" font-size="28" fill="#17744a" font-weight="bold">под десятками</text>
+<text x="605" y="352" font-size="28" fill="#8a93a6" font-weight="bold">невидимый</text>
+<text x="605" y="384" font-size="28" fill="#8a93a6" font-weight="bold">ноль</text>
+</g>
+<g font-family="Courier New, monospace" font-size="52" font-weight="bold" text-anchor="middle" fill="#1b2942">
+<text x="440" y="150" fill="#1b2942">2</text><text x="500" y="150" fill="#1b2942">4</text><text x="560" y="150" fill="#1b2942">8</text>
+<text x="320" y="210">×</text>
+<text x="500" y="210" fill="#1b2942">3</text><text x="560" y="210" fill="#1b2942">6</text>
+<text x="380" y="295" fill="#1b2942">1</text><text x="440" y="295" fill="#1b2942">4</text><text x="500" y="295" fill="#1b2942">8</text><text x="560" y="295" fill="#1b2942">8</text>
+<text x="320" y="362">+</text>
+<text x="380" y="362" fill="#17744a">7</text><text x="440" y="362" fill="#17744a">4</text><text x="500" y="362" fill="#17744a">4</text>
+<text x="560" y="362" fill="#8a93a6">0</text>
+<text x="380" y="445" fill="#1b2942">8</text><text x="440" y="445" fill="#1b2942">9</text><text x="500" y="445" fill="#1b2942">2</text><text x="560" y="445" fill="#1b2942">8</text>
+</g>
+<g stroke="#1b2942" stroke-width="4"><line x1="300" y1="222" x2="590" y2="222"/><line x1="300" y1="396" x2="590" y2="396"/></g>
+</svg>
