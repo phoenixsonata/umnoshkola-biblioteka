@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18",
+"updated": "2026-12-19",
 "authors": [
 {
 "id": "ekaterina-zhuntova",
@@ -1382,6 +1382,62 @@
 "url": "https://biblioteka.umnoshkola.ru/2-klass/russkij-yazyk/imya-prilagatelnoe/",
 "title": "Имя прилагательное и его связь с именем существительным",
 "published": "2026-12-18",
+"author": "evgeniya-rybalko",
+"where": "2 класс, русский язык",
+"section": "Морфология"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/2-klass/literaturnoe-chtenie/poteshki-schitalki-skorogovorki-nebylicy/",
+"title": "Потешки, считалки, скороговорки и небылицы",
+"published": "2026-12-19",
+"author": "anna-gromyko",
+"where": "2 класс, литературное чтение",
+"section": "Фольклор (устное народное творчество)"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/literaturnoe-chtenie/tyutchev-majkov-osen-epitet-sravnenie/",
+"title": "Эпитет, сравнение, олицетворение: Ф.И. Тютчев и А.Н. Майков об осени",
+"published": "2026-12-19",
+"author": "anna-gromyko",
+"where": "3 класс, литературное чтение",
+"section": "Картины природы и произведения о животных"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/matematika/uvelichenie-i-umenshenie-v-neskolko-raz/",
+"title": "Увеличение и уменьшение числа в несколько раз",
+"published": "2026-12-19",
+"author": "ekaterina-zhuntova",
+"where": "3 класс, математика",
+"section": "Числа и величины"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/4-klass/matematika/delenie-mnogoznachnogo-na-odnoznachnoe/",
+"title": "Письменное деление многозначного числа на однозначное число",
+"published": "2026-12-19",
+"author": "ekaterina-zhuntova",
+"where": "4 класс, математика",
+"section": "Арифметические действия"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/okruzhayushhij-mir/rossiya-nasha-rodina/",
+"title": "Россия — наша Родина: что такое Родина и символы России",
+"published": "2026-12-19",
+"author": "evgeniya-rybalko",
+"where": "1 класс, окружающий мир",
+"section": "Россия — наша Родина"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/russkij-yazyk/udarenie-v-slove/",
+"title": "Ударение в слове: ударные и безударные гласные",
+"published": "2026-12-19",
+"author": "evgeniya-rybalko",
+"where": "1 класс, русский язык",
+"section": "Фонетика"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/2-klass/russkij-yazyk/glagol/",
+"title": "Глагол: значение и вопросы что делать? что сделать?",
+"published": "2026-12-19",
 "author": "evgeniya-rybalko",
 "where": "2 класс, русский язык",
 "section": "Морфология"
