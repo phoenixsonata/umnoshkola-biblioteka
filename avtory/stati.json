@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19",
+"updated": "2026-12-20",
 "authors": [
 {
 "id": "ekaterina-zhuntova",
@@ -1441,6 +1441,62 @@
 "author": "evgeniya-rybalko",
 "where": "2 класс, русский язык",
 "section": "Морфология"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/literaturnoe-chtenie/bukva-b-zvuki-b/",
+"title": "Буква Б: звуки [б] и [б'], сравнение с [п]",
+"published": "2026-12-20",
+"author": "anna-gromyko",
+"where": "1 класс, литературное чтение",
+"section": "Обучение грамоте"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/literaturnoe-chtenie/alenushka-i-sivka-burka/",
+"title": "Народные сказки: «Сестрица Алёнушка и братец Иванушка», «Сивка-бурка»",
+"published": "2026-12-20",
+"author": "anna-gromyko",
+"where": "3 класс, литературное чтение",
+"section": "Фольклор (устное народное творчество)"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/matematika/proverka-vychislenij/",
+"title": "Проверка вычислений: прикидка, обратное действие, калькулятор",
+"published": "2026-12-20",
+"author": "ekaterina-zhuntova",
+"where": "3 класс, математика",
+"section": "Арифметические действия"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/4-klass/matematika/delenie-na-dvuznachnoe-chislo/",
+"title": "Письменное деление многозначного числа на двузначное число",
+"published": "2026-12-20",
+"author": "ekaterina-zhuntova",
+"where": "4 класс, математика",
+"section": "Арифметические действия"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/okruzhayushhij-mir/moya-semya/",
+"title": "Моя семья: поколения, права и обязанности",
+"published": "2026-12-20",
+"author": "evgeniya-rybalko",
+"where": "1 класс, окружающий мир",
+"section": "Семья"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/2-klass/russkij-yazyk/chislo-sushchestvitelnyh/",
+"title": "Единственное и множественное число имён существительных",
+"published": "2026-12-20",
+"author": "evgeniya-rybalko",
+"where": "2 класс, русский язык",
+"section": "Морфология"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/4-klass/russkij-yazyk/padezhnye-okonchaniya-sushchestvitelnyh/",
+"title": "Падежные окончания имён существительных в единственном числе",
+"published": "2026-12-20",
+"author": "evgeniya-rybalko",
+"where": "4 класс, русский язык",
+"section": "Орфография и пунктуация"
 }
 ]
 }
