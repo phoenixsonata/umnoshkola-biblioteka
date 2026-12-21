@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20",
+"updated": "2026-12-21",
 "authors": [
 {
 "id": "ekaterina-zhuntova",
@@ -1452,7 +1452,7 @@
 },
 {
 "url": "https://biblioteka.umnoshkola.ru/3-klass/literaturnoe-chtenie/alenushka-i-sivka-burka/",
-"title": "Народные сказки: «Сестрица Алёнушка и братец Иванушка», «Сивка-бурка»",
+"title": "Признаки волшебной сказки: «Сестрица Алёнушка и братец Иванушка», «Сивка-бурка»",
 "published": "2026-12-20",
 "author": "anna-gromyko",
 "where": "3 класс, литературное чтение",
@@ -1494,6 +1494,62 @@
 "url": "https://biblioteka.umnoshkola.ru/4-klass/russkij-yazyk/padezhnye-okonchaniya-sushchestvitelnyh/",
 "title": "Падежные окончания имён существительных в единственном числе",
 "published": "2026-12-20",
+"author": "evgeniya-rybalko",
+"where": "4 класс, русский язык",
+"section": "Орфография и пунктуация"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/literaturnoe-chtenie/bukva-z-zvuki-z/",
+"title": "Буква З: звуки [з] и [з']",
+"published": "2026-12-21",
+"author": "anna-gromyko",
+"where": "1 класс, литературное чтение",
+"section": "Обучение грамоте"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/literaturnoe-chtenie/malye-zhanry-folklora/",
+"title": "Народные песни, малые жанры фольклора и виды загадок",
+"published": "2026-12-21",
+"author": "anna-gromyko",
+"where": "3 класс, литературное чтение",
+"section": "Фольклор (устное народное творчество)"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/matematika/svojstva-slozheniya-i-umnozheniya/",
+"title": "Переместительное и сочетательное свойства сложения и умножения",
+"published": "2026-12-21",
+"author": "ekaterina-zhuntova",
+"where": "3 класс, математика",
+"section": "Арифметические действия"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/4-klass/matematika/delenie-s-ostatkom-pismenno/",
+"title": "Деление с остатком: письменные вычисления",
+"published": "2026-12-21",
+"author": "ekaterina-zhuntova",
+"where": "4 класс, математика",
+"section": "Арифметические действия"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/okruzhayushhij-mir/rabochee-mesto-shkolnika/",
+"title": "Рабочее место школьника",
+"published": "2026-12-21",
+"author": "evgeniya-rybalko",
+"where": "1 класс, окружающий мир",
+"section": "Школа и школьная жизнь"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/2-klass/russkij-yazyk/imya-sushchestvitelnoe/",
+"title": "Имя существительное: значение и вопросы кто? что?",
+"published": "2026-12-21",
+"author": "evgeniya-rybalko",
+"where": "2 класс, русский язык",
+"section": "Морфология"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/4-klass/russkij-yazyk/pravopisanie-suffiksov-i-pristavok/",
+"title": "Правописание суффиксов и приставок",
+"published": "2026-12-21",
 "author": "evgeniya-rybalko",
 "where": "4 класс, русский язык",
 "section": "Орфография и пунктуация"
