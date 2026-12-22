@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21",
+"updated": "2026-12-22",
 "authors": [
 {
 "id": "ekaterina-zhuntova",
@@ -1553,6 +1553,62 @@
 "author": "evgeniya-rybalko",
 "where": "4 класс, русский язык",
 "section": "Орфография и пунктуация"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/literaturnoe-chtenie/bukva-m-zvuki-m/",
+"title": "Буква М: звуки [м] и [м']",
+"published": "2026-12-22",
+"author": "anna-gromyko",
+"where": "1 класс, литературное чтение",
+"section": "Обучение грамоте"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/literaturnoe-chtenie/byliny-ob-ile-muromce/",
+"title": "Былины об Илье Муромце: что такое былина",
+"published": "2026-12-22",
+"author": "anna-gromyko",
+"where": "3 класс, литературное чтение",
+"section": "Фольклор (устное народное творчество)"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/matematika/neizvestnyj-komponent/",
+"title": "Нахождение неизвестного компонента арифметического действия",
+"published": "2026-12-22",
+"author": "ekaterina-zhuntova",
+"where": "3 класс, математика",
+"section": "Арифметические действия"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/4-klass/matematika/umnozhenie-delenie-na-10-100-1000/",
+"title": "Умножение и деление на 10, 100, 1000",
+"published": "2026-12-22",
+"author": "ekaterina-zhuntova",
+"where": "4 класс, математика",
+"section": "Арифметические действия"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/okruzhayushhij-mir/klassnyj-kollektiv-vezhlivost/",
+"title": "Классный коллектив, друзья-одноклассники и вежливость",
+"published": "2026-12-22",
+"author": "evgeniya-rybalko",
+"where": "1 класс, окружающий мир",
+"section": "Школа и школьная жизнь"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/2-klass/russkij-yazyk/pristavka-kak-chast-slova/",
+"title": "Приставка как часть слова",
+"published": "2026-12-22",
+"author": "evgeniya-rybalko",
+"where": "2 класс, русский язык",
+"section": "Состав слова"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/4-klass/russkij-yazyk/pryamaya-rech-posle-slov-avtora/",
+"title": "Предложения с прямой речью после слов автора",
+"published": "2026-12-22",
+"author": "evgeniya-rybalko",
+"where": "4 класс, русский язык",
+"section": "Синтаксис"
 }
 ]
 }
