@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24",
+"updated": "2026-12-25",
 "authors": [
 {
 "id": "ekaterina-zhuntova",
@@ -1718,6 +1718,62 @@
 "url": "https://biblioteka.umnoshkola.ru/4-klass/russkij-yazyk/zapyataya-pri-odnorodnyh-chlenah/",
 "title": "Запятая и другие знаки при однородных членах предложения",
 "published": "2026-12-24",
+"author": "evgeniya-rybalko",
+"where": "4 класс, русский язык",
+"section": "Синтаксис"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/literaturnoe-chtenie/bukva-v-zvuki/",
+"title": "Буква В: звуки [в] и [в']",
+"published": "2026-12-25",
+"author": "anna-gromyko",
+"where": "1 класс, литературное чтение",
+"section": "Обучение грамоте"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/literaturnoe-chtenie/annotaciya-predislovie-otzyv/",
+"title": "Как работать с книгой: предисловие, аннотация, отзыв",
+"published": "2026-12-25",
+"author": "anna-gromyko",
+"where": "3 класс, литературное чтение",
+"section": "Работа с детской книгой и справочной литературой"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/matematika/reshenie-zadachi-analiz-model-plan/",
+"title": "Решение задачи арифметическим способом: анализ, модель, план",
+"published": "2026-12-25",
+"author": "ekaterina-zhuntova",
+"where": "3 класс, математика",
+"section": "Текстовые задачи"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/4-klass/matematika/umnozhenie-i-delenie-velichin/",
+"title": "Умножение и деление величины на однозначное число",
+"published": "2026-12-25",
+"author": "ekaterina-zhuntova",
+"where": "4 класс, математика",
+"section": "Арифметические действия"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/okruzhayushhij-mir/malaya-rodina/",
+"title": "Родной край — малая родина и его культурные объекты",
+"published": "2026-12-25",
+"author": "evgeniya-rybalko",
+"where": "1 класс, окружающий мир",
+"section": "Россия — наша Родина"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/2-klass/russkij-yazyk/sochetaniya-chk-chn-cht-shhn-nch/",
+"title": "Сочетания чк, чн, чт, щн, нч",
+"published": "2026-12-25",
+"author": "evgeniya-rybalko",
+"where": "2 класс, русский язык",
+"section": "Орфография и пунктуация"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/4-klass/russkij-yazyk/odnorodnye-chleny-intonaciya/",
+"title": "Однородные члены предложения и интонация перечисления",
+"published": "2026-12-25",
 "author": "evgeniya-rybalko",
 "where": "4 класс, русский язык",
 "section": "Синтаксис"
