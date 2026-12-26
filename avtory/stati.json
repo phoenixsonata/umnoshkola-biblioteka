@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25",
+"updated": "2026-12-26",
 "authors": [
 {
 "id": "ekaterina-zhuntova",
@@ -1774,6 +1774,62 @@
 "url": "https://biblioteka.umnoshkola.ru/4-klass/russkij-yazyk/odnorodnye-chleny-intonaciya/",
 "title": "Однородные члены предложения и интонация перечисления",
 "published": "2026-12-25",
+"author": "evgeniya-rybalko",
+"where": "4 класс, русский язык",
+"section": "Синтаксис"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/literaturnoe-chtenie/bukva-r-zvuki/",
+"title": "Буква Р: звуки [р] и [р']",
+"published": "2026-12-26",
+"author": "anna-gromyko",
+"where": "1 класс, литературное чтение",
+"section": "Обучение грамоте"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/literaturnoe-chtenie/pervye-knigi-na-rusi/",
+"title": "Первые книги на Руси: книга как вид искусства и ценность чтения",
+"published": "2026-12-26",
+"author": "anna-gromyko",
+"where": "3 класс, литературное чтение",
+"section": "Работа с детской книгой и справочной литературой"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/matematika/uvelichit-umenshit-na-neskolko-edinic/",
+"title": "Увеличение и уменьшение числа в пределах 20 на несколько единиц",
+"published": "2026-12-26",
+"author": "ekaterina-zhuntova",
+"where": "1 класс, математика",
+"section": "Числа и величины"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/4-klass/matematika/znachenie-vyrazheniya-3-4-dejstviya/",
+"title": "Значение числового выражения с 3–4 действиями в пределах 100 000",
+"published": "2026-12-26",
+"author": "ekaterina-zhuntova",
+"where": "4 класс, математика",
+"section": "Арифметические действия"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/okruzhayushhij-mir/pamyatniki-rodnogo-kraya/",
+"title": "Родной край — малая родина: памятники природы и культуры",
+"published": "2026-12-26",
+"author": "evgeniya-rybalko",
+"where": "3 класс, окружающий мир",
+"section": "Наша родина — Российская Федерация"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/2-klass/russkij-yazyk/orfogramma-v-chastyah-slova/",
+"title": "Как решать орфографическую задачу: орфограммы в частях слова",
+"published": "2026-12-26",
+"author": "evgeniya-rybalko",
+"where": "2 класс, русский язык",
+"section": "Орфография и пунктуация"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/4-klass/russkij-yazyk/slovosochetanie/",
+"title": "Словосочетание: связь слов и отличие от предложения",
+"published": "2026-12-26",
 "author": "evgeniya-rybalko",
 "where": "4 класс, русский язык",
 "section": "Синтаксис"
