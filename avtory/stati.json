@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26",
+"updated": "2026-12-27",
 "authors": [
 {
 "id": "ekaterina-zhuntova",
@@ -1830,6 +1830,62 @@
 "url": "https://biblioteka.umnoshkola.ru/4-klass/russkij-yazyk/slovosochetanie/",
 "title": "Словосочетание: связь слов и отличие от предложения",
 "published": "2026-12-26",
+"author": "evgeniya-rybalko",
+"where": "4 класс, русский язык",
+"section": "Синтаксис"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/literaturnoe-chtenie/bukva-l-zvuki/",
+"title": "Буква Л: звуки [л] и [л']",
+"published": "2026-12-27",
+"author": "anna-gromyko",
+"where": "1 класс, литературное чтение",
+"section": "Обучение грамоте"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/2-klass/literaturnoe-chtenie/narodnye-pesni-zaklichki-vesnyanki/",
+"title": "Народные песни, заклички и веснянки",
+"published": "2026-12-27",
+"author": "anna-gromyko",
+"where": "2 класс, литературное чтение",
+"section": "Фольклор (устное народное творчество)"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/matematika/dlina-sravnenie-lineyka/",
+"title": "Длина и её измерение: сравнение по длине, работа с линейкой",
+"published": "2026-12-27",
+"author": "ekaterina-zhuntova",
+"where": "1 класс, математика",
+"section": "Числа и величины"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/matematika/zapis-resheniya-zadachi/",
+"title": "Запись решения задачи по действиям и с помощью числового выражения",
+"published": "2026-12-27",
+"author": "ekaterina-zhuntova",
+"where": "3 класс, математика",
+"section": "Текстовые задачи"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/okruzhayushhij-mir/gosudarstvennye-simvoly-rossii/",
+"title": "Государственные символы России, культура и традиции её народов",
+"published": "2026-12-27",
+"author": "evgeniya-rybalko",
+"where": "3 класс, окружающий мир",
+"section": "Наша родина — Российская Федерация"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/2-klass/russkij-yazyk/neproveryaemye-glasnye-slovar/",
+"title": "Непроверяемые гласные и орфографический словарь",
+"published": "2026-12-27",
+"author": "evgeniya-rybalko",
+"where": "2 класс, русский язык",
+"section": "Орфография и пунктуация"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/4-klass/russkij-yazyk/predlozheniya-s-obrashcheniem/",
+"title": "Предложения с обращением",
+"published": "2026-12-27",
 "author": "evgeniya-rybalko",
 "where": "4 класс, русский язык",
 "section": "Синтаксис"
