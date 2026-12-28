@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27",
+"updated": "2026-12-28",
 "authors": [
 {
 "id": "ekaterina-zhuntova",
@@ -1886,6 +1886,62 @@
 "url": "https://biblioteka.umnoshkola.ru/4-klass/russkij-yazyk/predlozheniya-s-obrashcheniem/",
 "title": "Предложения с обращением",
 "published": "2026-12-27",
+"author": "evgeniya-rybalko",
+"where": "4 класс, русский язык",
+"section": "Синтаксис"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/literaturnoe-chtenie/bukva-t-zvuki/",
+"title": "Буква Т: звуки [т] и [т']",
+"published": "2026-12-28",
+"author": "anna-gromyko",
+"where": "1 класс, литературное чтение",
+"section": "Обучение грамоте"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/2-klass/literaturnoe-chtenie/poslovitsy-zagadki/",
+"title": "Пословицы, загадки и другие малые жанры фольклора",
+"published": "2026-12-28",
+"author": "anna-gromyko",
+"where": "2 класс, литературное чтение",
+"section": "Фольклор (устное народное творчество)"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/matematika/santimetr-detsimetr/",
+"title": "Единицы длины: сантиметр, дециметр и соотношение между ними",
+"published": "2026-12-28",
+"author": "ekaterina-zhuntova",
+"where": "1 класс, математика",
+"section": "Числа и величины"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/4-klass/matematika/bukvy-v-matematike/",
+"title": "Буквы для обозначения чисел и неизвестного компонента действия",
+"published": "2026-12-28",
+"author": "ekaterina-zhuntova",
+"where": "4 класс, математика",
+"section": "Арифметические действия"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/okruzhayushhij-mir/obshchestvo-pravila/",
+"title": "Что такое общество и зачем нужны правила поведения",
+"published": "2026-12-28",
+"author": "evgeniya-rybalko",
+"where": "3 класс, окружающий мир",
+"section": "Наша родина — Российская Федерация"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/russkij-yazyk/harakteristika-zvukov/",
+"title": "Характеристика звуков, звуковой и буквенный состав слова",
+"published": "2026-12-28",
+"author": "evgeniya-rybalko",
+"where": "3 класс, русский язык",
+"section": "Фонетика и графика"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/4-klass/russkij-yazyk/vidy-predlozhenij/",
+"title": "Виды предложений, распространённые и нераспространённые",
+"published": "2026-12-28",
 "author": "evgeniya-rybalko",
 "where": "4 класс, русский язык",
 "section": "Синтаксис"
