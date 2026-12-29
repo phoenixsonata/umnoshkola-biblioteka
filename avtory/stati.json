@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28",
+"updated": "2026-12-29",
 "authors": [
 {
 "id": "ekaterina-zhuntova",
@@ -1945,6 +1945,62 @@
 "author": "evgeniya-rybalko",
 "where": "4 класс, русский язык",
 "section": "Синтаксис"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/literaturnoe-chtenie/bukva-k-zvuki/",
+"title": "Буква К: звуки [к] и [к']",
+"published": "2026-12-29",
+"author": "anna-gromyko",
+"where": "1 класс, литературное чтение",
+"section": "Обучение грамоте"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/2-klass/literaturnoe-chtenie/kak-vybrat-knigu/",
+"title": "Как устроена книга и как её выбрать",
+"published": "2026-12-29",
+"author": "anna-gromyko",
+"where": "2 класс, литературное чтение",
+"section": "Работа с детской книгой и справочной литературой"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/matematika/proverka-resheniya-zadachi/",
+"title": "Проверка решения задачи и оценка полученного результата",
+"published": "2026-12-29",
+"author": "ekaterina-zhuntova",
+"where": "3 класс, математика",
+"section": "Текстовые задачи"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/4-klass/matematika/ravenstvo-s-neizvestnym/",
+"title": "Равенство с неизвестным компонентом: запись и нахождение",
+"published": "2026-12-29",
+"author": "ekaterina-zhuntova",
+"where": "4 класс, математика",
+"section": "Арифметические действия"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/okruzhayushhij-mir/gornye-porody-mineraly/",
+"title": "Горные породы, минералы и полезные ископаемые",
+"published": "2026-12-29",
+"author": "evgeniya-rybalko",
+"where": "3 класс, окружающий мир",
+"section": "Методы изучения природы и вещества"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/russkij-yazyk/tverdye-myagkie-shipyashchie/",
+"title": "Твёрдые, мягкие и шипящие согласные звуки",
+"published": "2026-12-29",
+"author": "evgeniya-rybalko",
+"where": "1 класс, русский язык",
+"section": "Фонетика"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/4-klass/russkij-yazyk/spryazhenie-glagolov/",
+"title": "I и II спряжение глаголов: как определить",
+"published": "2026-12-29",
+"author": "evgeniya-rybalko",
+"where": "4 класс, русский язык",
+"section": "Морфология"
 }
 ]
 }
