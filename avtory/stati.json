@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29",
+"updated": "2026-12-30",
 "authors": [
 {
 "id": "ekaterina-zhuntova",
@@ -1998,6 +1998,62 @@
 "url": "https://biblioteka.umnoshkola.ru/4-klass/russkij-yazyk/spryazhenie-glagolov/",
 "title": "I и II спряжение глаголов: как определить",
 "published": "2026-12-29",
+"author": "evgeniya-rybalko",
+"where": "4 класс, русский язык",
+"section": "Морфология"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/literaturnoe-chtenie/bukva-s-zvuki/",
+"title": "Буква С: звуки [с] и [с']",
+"published": "2026-12-30",
+"author": "anna-gromyko",
+"where": "1 класс, литературное чтение",
+"section": "Обучение грамоте"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/2-klass/literaturnoe-chtenie/andersen-ognivo-pyatero-iz-odnogo-struchka/",
+"title": "Х.-К. Андерсен «Огниво», «Пятеро из одного стручка»",
+"published": "2026-12-30",
+"author": "anna-gromyko",
+"where": "2 класс, литературное чтение",
+"section": "Зарубежная литература"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/matematika/zadachi-na-smysl-dejstvij/",
+"title": "Задачи на смысл арифметических действий и деление с остатком",
+"published": "2026-12-30",
+"author": "ekaterina-zhuntova",
+"where": "3 класс, математика",
+"section": "Текстовые задачи"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/4-klass/matematika/zadacha-v-2-3-dejstviya/",
+"title": "Текстовая задача в 2–3 действия: анализ, модель, план, проверка",
+"published": "2026-12-30",
+"author": "ekaterina-zhuntova",
+"where": "4 класс, математика",
+"section": "Текстовые задачи"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/2-klass/okruzhayushhij-mir/krasnaya-kniga-rossii/",
+"title": "Красная книга России: редкие растения и животные",
+"published": "2026-12-30",
+"author": "evgeniya-rybalko",
+"where": "2 класс, окружающий мир",
+"section": "Красная книга России и заповедники"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/russkij-yazyk/kak-pisat-bukvy-yo-j-h-yu/",
+"title": "Как писать буквы ё, й, х, ю",
+"published": "2026-12-30",
+"author": "evgeniya-rybalko",
+"where": "1 класс, русский язык",
+"section": "Письмо"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/4-klass/russkij-yazyk/izmenenie-glagolov-po-licam/",
+"title": "Спряжение глаголов: изменение по лицам и числам",
+"published": "2026-12-30",
 "author": "evgeniya-rybalko",
 "where": "4 класс, русский язык",
 "section": "Морфология"
