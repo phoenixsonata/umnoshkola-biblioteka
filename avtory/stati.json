@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30",
+"updated": "2026-12-31",
 "authors": [
 {
 "id": "ekaterina-zhuntova",
@@ -2054,6 +2054,62 @@
 "url": "https://biblioteka.umnoshkola.ru/4-klass/russkij-yazyk/izmenenie-glagolov-po-licam/",
 "title": "Спряжение глаголов: изменение по лицам и числам",
 "published": "2026-12-30",
+"author": "evgeniya-rybalko",
+"where": "4 класс, русский язык",
+"section": "Морфология"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/literaturnoe-chtenie/bukva-n-zvuki/",
+"title": "Буква Н: звуки [н] и [н']",
+"published": "2026-12-31",
+"author": "anna-gromyko",
+"where": "1 класс, литературное чтение",
+"section": "Обучение грамоте"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/2-klass/literaturnoe-chtenie/perro-kot-v-sapogah/",
+"title": "Ш. Перро «Кот в сапогах»: построение сказки и герои",
+"published": "2026-12-31",
+"author": "anna-gromyko",
+"where": "2 класс, литературное чтение",
+"section": "Зарубежная литература"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/matematika/raznostnoe-i-kratnoe-sravnenie/",
+"title": "Задачи на отношения и сравнение: разностное и кратное",
+"published": "2026-12-31",
+"author": "ekaterina-zhuntova",
+"where": "3 класс, математика",
+"section": "Текстовые задачи"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/4-klass/matematika/zadachi-na-dvizhenie/",
+"title": "Задачи на движение: скорость, время, пройденный путь",
+"published": "2026-12-31",
+"author": "ekaterina-zhuntova",
+"where": "4 класс, математика",
+"section": "Текстовые задачи"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/2-klass/okruzhayushhij-mir/zhivotnye-v-raznye-vremena-goda/",
+"title": "Как живут животные в разные времена года",
+"published": "2026-12-31",
+"author": "evgeniya-rybalko",
+"where": "2 класс, окружающий мир",
+"section": "Многообразие животных"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/russkij-yazyk/kak-pisat-bukvy-ch-myagkij-znak-sh-zh/",
+"title": "Как писать буквы ч, ь, ш, ж",
+"published": "2026-12-31",
+"author": "evgeniya-rybalko",
+"where": "1 класс, русский язык",
+"section": "Письмо"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/4-klass/russkij-yazyk/glagol-v-predlozhenii-razbor-po-sostavu/",
+"title": "Глагол в словосочетании и предложении, разбор по составу",
+"published": "2026-12-31",
 "author": "evgeniya-rybalko",
 "where": "4 класс, русский язык",
 "section": "Морфология"
