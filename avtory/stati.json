@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31",
+"updated": "2027-01-01",
 "authors": [
 {
 "id": "ekaterina-zhuntova",
@@ -2110,6 +2110,62 @@
 "url": "https://biblioteka.umnoshkola.ru/4-klass/russkij-yazyk/glagol-v-predlozhenii-razbor-po-sostavu/",
 "title": "Глагол в словосочетании и предложении, разбор по составу",
 "published": "2026-12-31",
+"author": "evgeniya-rybalko",
+"where": "4 класс, русский язык",
+"section": "Морфология"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/literaturnoe-chtenie/bukva-u-zvuk-u/",
+"title": "Буква У и звук [у]",
+"published": "2027-01-01",
+"author": "anna-gromyko",
+"where": "1 класс, литературное чтение",
+"section": "Обучение грамоте"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/2-klass/literaturnoe-chtenie/grimm-bremenskie-muzykanty/",
+"title": "Братья Гримм «Бременские музыканты»: дружба и план сказки",
+"published": "2027-01-01",
+"author": "anna-gromyko",
+"where": "2 класс, литературное чтение",
+"section": "Зарубежная литература"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/matematika/zadachi-na-zavisimosti-velichin/",
+"title": "Задачи на зависимости: купля-продажа, расчёт времени и количества",
+"published": "2027-01-01",
+"author": "ekaterina-zhuntova",
+"where": "3 класс, математика",
+"section": "Текстовые задачи"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/4-klass/matematika/zadachi-na-rabotu/",
+"title": "Задачи на работу: производительность, время, объём работы",
+"published": "2027-01-01",
+"author": "ekaterina-zhuntova",
+"where": "4 класс, математика",
+"section": "Текстовые задачи"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/2-klass/okruzhayushhij-mir/razmnozhenie-zhivotnyh/",
+"title": "Размножение животных и их потомство",
+"published": "2027-01-01",
+"author": "evgeniya-rybalko",
+"where": "2 класс, окружающий мир",
+"section": "Многообразие животных"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/russkij-yazyk/kak-pisat-bukvy-b-d-ya-g/",
+"title": "Как писать буквы б, д, я, г",
+"published": "2027-01-01",
+"author": "evgeniya-rybalko",
+"where": "1 класс, русский язык",
+"section": "Письмо"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/4-klass/russkij-yazyk/vremena-glagola/",
+"title": "Времена глагола: настоящее, прошедшее, будущее",
+"published": "2027-01-01",
 "author": "evgeniya-rybalko",
 "where": "4 класс, русский язык",
 "section": "Морфология"
