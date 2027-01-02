@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01",
+"updated": "2027-01-02",
 "authors": [
 {
 "id": "ekaterina-zhuntova",
@@ -2166,6 +2166,62 @@
 "url": "https://biblioteka.umnoshkola.ru/4-klass/russkij-yazyk/vremena-glagola/",
 "title": "Времена глагола: настоящее, прошедшее, будущее",
 "published": "2027-01-01",
+"author": "evgeniya-rybalko",
+"where": "4 класс, русский язык",
+"section": "Морфология"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/literaturnoe-chtenie/bukvy-i-y-zvuki/",
+"title": "Буквы И и Ы, звуки [и] и [ы]",
+"published": "2027-01-02",
+"author": "anna-gromyko",
+"where": "1 класс, литературное чтение",
+"section": "Обучение грамоте"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/2-klass/literaturnoe-chtenie/skazki-o-hitrecah/",
+"title": "Сказки о хитрецах: «Вершки и корешки», «Как Джек ходил счастье искать»",
+"published": "2027-01-02",
+"author": "anna-gromyko",
+"where": "2 класс, литературное чтение",
+"section": "Зарубежная литература"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/3-klass/matematika/dolya-polovina-tret-chetvert/",
+"title": "Доля величины: половина, треть, четверть, пятая, десятая часть",
+"published": "2027-01-02",
+"author": "ekaterina-zhuntova",
+"where": "3 класс, математика",
+"section": "Текстовые задачи"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/4-klass/matematika/zadachi-na-kuplyu-prodazhu/",
+"title": "Задачи на куплю-продажу: цена, количество, стоимость",
+"published": "2027-01-02",
+"author": "ekaterina-zhuntova",
+"where": "4 класс, математика",
+"section": "Текстовые задачи"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/2-klass/okruzhayushhij-mir/zemnovodnye-i-presmykayushchiesya/",
+"title": "Земноводные и пресмыкающиеся",
+"published": "2027-01-02",
+"author": "evgeniya-rybalko",
+"where": "2 класс, окружающий мир",
+"section": "Многообразие животных"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/1-klass/russkij-yazyk/kak-pisat-bukvy-p-m-z/",
+"title": "Как писать буквы п, м, з",
+"published": "2027-01-02",
+"author": "evgeniya-rybalko",
+"where": "1 класс, русский язык",
+"section": "Письмо"
+},
+{
+"url": "https://biblioteka.umnoshkola.ru/4-klass/russkij-yazyk/neopredelyonnaya-forma-glagola/",
+"title": "Неопределённая форма глагола: что делать? что сделать?",
+"published": "2027-01-02",
 "author": "evgeniya-rybalko",
 "where": "4 класс, русский язык",
 "section": "Морфология"
